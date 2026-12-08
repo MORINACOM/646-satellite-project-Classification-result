@@ -1,0 +1,3 @@
+RedHatSatellite/satellite-clone
+phess/satellite6-deploy-ansible-role
+scdaniels/vbox-kickstart

@@ -1,0 +1,4 @@
+ErikJP/satellite-api
+fredliporace/cbers-on-aws
+mapbox/sentinel-tiler
+ztubb/sat_telem_project

@@ -1,0 +1,4 @@
+Ehab311/satellite-image-classification
+PavanMutyla/Satellite_image_classifier
+ayushk7102/CNN-Satellite-Image-Classifier
+prathamesh223/Satellite-Image-Classification-Using-CNN

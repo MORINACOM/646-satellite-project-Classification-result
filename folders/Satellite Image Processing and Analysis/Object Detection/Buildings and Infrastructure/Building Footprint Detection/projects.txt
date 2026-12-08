@@ -1,0 +1,2 @@
+chenzhaiyu/footprint-detection
+yasserius/satellite_image_tinhouse_detector

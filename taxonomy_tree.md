@@ -1,0 +1,1312 @@
+# Taxonomy Tree
+
+- **Software** (646 repos)
+  - Dimension: Functional domain of satellite and space-related software
+  - **Ground Station and Communication** (58 repos)
+    - Definition: Software for communicating with satellites, receiving telemetry, and managing ground-based equipment.
+    - Dimension: Ground station and communication software functional role
+    - **Satellite tracking and antenna pointing** (10 repos)
+      - Definition: Software and hardware designs for predicting satellite orbits, calculating look angles, and controlling antenna rotators or pointing systems.
+      - Dimension: Primary functional role in satellite tracking and antenna pointing
+      - **Orbit Prediction and Look Angle Calculation** (2 repos)
+        - Definition: Repositories that focus on computing satellite positions, look angles (azimuth, elevation), Doppler shift, and related parameters from orbital data such as TLEs.
+        - Dimension: Primary functional role in satellite tracking and antenna pointing
+      - **Antenna Rotator Control and Pointing Systems** (4 repos)
+        - Definition: Repositories that implement hardware control for antenna rotators or pointing mechanisms, including embedded software for microcontrollers and interfaces to commercial rotators.
+        - Dimension: Primary functional role in satellite tracking and antenna pointing
+      - **Integrated Tracking and Scheduling Systems** (4 repos)
+        - Definition: Repositories that combine orbit prediction, scheduling, and often rotator control into a complete system for automated satellite tracking and data reception.
+        - Dimension: Primary functional role in satellite tracking and antenna pointing
+    - **Signal reception and decoding** (11 repos)
+      - Definition: Software that receives, demodulates, decodes, or processes raw satellite signals into usable data such as images, telemetry, or packets.
+      - Dimension: Functional role in signal reception and decoding pipeline
+      - **Decoder** (5 repos)
+        - Definition: Software that converts demodulated or raw digital data into usable information such as images, telemetry, or packets by interpreting specific satellite protocols.
+        - Dimension: By satellite protocol or mission family
+        - **Amateur satellite protocol decoders** (2 repos)
+          - Definition: Decoders for protocols used by amateur radio satellites, often with open standards and community-driven development.
+          - Dimension: By satellite protocol or mission family
+        - **Weather satellite decoders** (1 repos)
+          - Definition: Decoders for meteorological satellites that transmit imagery and telemetry, often in specific formats like S-VISSR.
+          - Dimension: By satellite protocol or mission family
+        - **Specific mission or constellation decoders** (2 repos)
+          - Definition: Decoders tailored to a particular satellite or constellation, such as FUNcube or ORBCOMM, with specialized frame formats.
+          - Dimension: By satellite protocol or mission family
+      - **Demodulator** (1 repos)
+        - Definition: Software that extracts digital symbols or bits from raw radio frequency (RF) or intermediate frequency (IF) signals, often using software-defined radio techniques.
+        - Dimension: Functional role in signal reception and decoding pipeline
+      - **Signal Correction** (1 repos)
+        - Definition: Software that pre-processes received signals to correct for impairments such as Doppler shift before further processing.
+        - Dimension: Functional role in signal reception and decoding pipeline
+      - **Ground Station Automation and Management** (4 repos)
+        - Definition: Software that automates the overall process of satellite signal reception, including pass scheduling, recording, and coordination of multiple components.
+        - Dimension: Functional role in signal reception and decoding pipeline
+    - **Ground station control and telemetry display** (8 repos)
+      - Definition: Software that manages ground station hardware, displays telemetry, or provides interfaces for monitoring and commanding satellites.
+      - Dimension: Primary functional role of ground station software
+      - **Telemetry visualization and monitoring** (4 repos)
+        - Definition: Software primarily focused on displaying and monitoring telemetry data from satellites or rovers.
+        - Dimension: Primary functional role of ground station software
+      - **Protocol implementation and data handling** (3 repos)
+        - Definition: Software that defines, implements, or processes communication protocols for satellite or rover links, including packet parsing, serialization, and validation.
+        - Dimension: Primary functional role of ground station software
+      - **Hardware control and interfacing** (1 repos)
+        - Definition: Software that directly controls or interfaces with ground station hardware such as radios, rotors, or other equipment.
+        - Dimension: Primary functional role of ground station software
+    - **Link budget and communication system simulation** (11 repos)
+      - Definition: Tools for calculating link budgets, simulating satellite communication links, or analyzing physical layer performance.
+      - Dimension: Simulation and analysis focus in satellite link and communication systems
+      - **Link Budget Calculators** (2 repos)
+        - Definition: Tools specifically designed to compute link budgets for satellite communication links, including parameters like signal-to-noise ratio, atmospheric attenuation, and antenna size.
+        - Dimension: Simulation and analysis focus in satellite link and communication systems
+      - **Physical Layer Simulators** (3 repos)
+        - Definition: Simulators that model the physical layer of satellite communication systems, including modulation, coding, filtering, synchronization, and channel effects.
+        - Dimension: Simulation and analysis focus in satellite link and communication systems
+      - **System-Level Simulators** (2 repos)
+        - Definition: Simulators that model entire satellite communication systems or subsystems, including multiple components like transmitters, channels, and receivers, often to evaluate overall performance metrics such as bit error rate or coverage.
+        - Dimension: Simulation and analysis focus in satellite link and communication systems
+      - **Beam and Coverage Analysis Tools** (2 repos)
+        - Definition: Tools focused on analyzing or planning satellite beams, including beam assignment, beamforming, and coverage area calculations.
+        - Dimension: Simulation and analysis focus in satellite link and communication systems
+      - **Protocol and Access Simulators** (1 repos)
+        - Definition: Simulators or analysis tools for medium access control (MAC) or other communication protocols in satellite networks, focusing on aspects like reservation, contention, and success rates.
+        - Dimension: Simulation and analysis focus in satellite link and communication systems
+      - **Propagation and Geometry Calculators** (1 repos)
+        - Definition: Tools that compute radiowave propagation parameters and satellite link geometry, such as elevation angles, path lengths, and atmospheric effects based on ITU recommendations.
+        - Dimension: Simulation and analysis focus in satellite link and communication systems
+    - **Network simulation and performance analysis** (6 repos)
+      - Definition: Simulators and analysis tools for satellite networks, including routing, latency, and quality of service studies.
+      - Dimension: Functional purpose of satellite network research tool
+      - **Network Simulators** (2 repos)
+        - Definition: Software that models satellite network behavior by simulating nodes, links, and protocols, allowing users to configure scenarios and observe outcomes.
+        - Dimension: Functional purpose of satellite network research tool
+      - **Measurement Studies** (3 repos)
+        - Definition: Repositories that collect, process, and analyze data from real-world satellite network deployments (e.g., Starlink) to characterize performance, latency, or other metrics.
+        - Dimension: Functional purpose of satellite network research tool
+      - **Algorithm Implementations** (1 repos)
+        - Definition: Implementations of specific routing, caching, or other algorithms intended for satellite networks, often accompanied by simulation setups to evaluate their performance.
+        - Dimension: Functional purpose of satellite network research tool
+    - **Data processing and utilities** (5 repos)
+      - Definition: Tools for processing, converting, or managing satellite-related data, including GNSS data, telemetry formats, and image compression.
+      - Dimension: Data type and processing function
+      - **GNSS signal snapshot processing** (1 repos)
+        - Definition: Tools for handling raw GNSS signal snapshots, including acquisition, positioning algorithm development, and dataset provision.
+        - Dimension: Data type and processing function
+      - **Space packet header encoding/decoding** (1 repos)
+        - Definition: Libraries for encoding and decoding standardized space packet headers, such as CCSDS SpacePacket headers.
+        - Dimension: Data type and processing function
+      - **GNSS observation data processing** (1 repos)
+        - Definition: Code for processing GNSS logger or receiver output (e.g., RINEX files) to extract position, satellite coordinates, carrier phase, and other observables.
+        - Dimension: Data type and processing function
+      - **Image compression codec** (1 repos)
+        - Definition: Compression systems for satellite imagery, including lossless, lossy, and near-lossless compression tailored for Earth observation data.
+        - Dimension: Data type and processing function
+      - **NMEA data parsing and visualization** (1 repos)
+        - Definition: Tools for parsing NMEA sentences from GPS receivers and converting them to visualization formats like KML for geographic display.
+        - Dimension: Data type and processing function
+    - **Documentation and educational resources** (5 repos)
+      - Definition: Repositories that primarily provide guides, lists, or informational websites rather than executable software.
+      - Dimension: Type of informational content provided
+      - **Curated list** (1 repos)
+        - Definition: A repository that aggregates and organizes links, tools, or resources on a specific topic.
+        - Dimension: Type of informational content provided
+      - **Step-by-step guide** (1 repos)
+        - Definition: A repository that provides detailed instructions or procedures to accomplish a specific task or setup.
+        - Dimension: Type of informational content provided
+      - **Reference collection** (2 repos)
+        - Definition: A repository that serves as a central repository of factual information, often presented as a website for quick lookup.
+        - Dimension: Type of informational content provided
+      - **Demonstration website** (1 repos)
+        - Definition: A repository that hosts a website to showcase or visualize the results of a project or system.
+        - Dimension: Type of informational content provided
+    - **Hardware and embedded systems** (2 repos)
+      - Definition: Hardware designs, embedded firmware, or integrated hardware-software solutions for satellite communication and ground station equipment.
+      - Dimension: Ground station and communication software functional role
+  - **Satellite Image Processing and Analysis** (193 repos)
+    - Definition: Tools and libraries for processing, analyzing, and visualizing satellite imagery.
+    - Dimension: Primary functional purpose of satellite image processing and analysis tools
+    - **Image Segmentation** (49 repos)
+      - Definition: Tools that partition satellite images into meaningful regions or assign class labels to each pixel.
+      - Dimension: Segmentation target or application focus
+      - **Building and infrastructure segmentation** (11 repos)
+        - Definition: Repositories that focus on segmenting or extracting man-made structures such as buildings, rooftops, roads, and other infrastructure.
+        - Dimension: Specific infrastructure element targeted for segmentation
+        - **Building and Rooftop Segmentation** (6 repos)
+          - Definition: Repositories that segment buildings, rooftops, or building footprints from satellite or aerial imagery.
+          - Dimension: Specific technical approach or methodology for building/rooftop segmentation
+          - **Deep learning with U-Net architecture** (3 repos)
+            - Definition: Repositories that employ the U-Net neural network architecture or its variants for segmentation.
+            - Dimension: Specific technical approach or methodology for building/rooftop segmentation
+          - **Classical computer vision with OpenCV** (1 repos)
+            - Definition: Repositories that use traditional image processing and segmentation techniques implemented with the OpenCV library, without deep learning.
+            - Dimension: Specific technical approach or methodology for building/rooftop segmentation
+          - **General deep learning segmentation (unspecified architecture)** (2 repos)
+            - Definition: Repositories that apply deep learning for segmentation but do not specify a particular architecture in the provided description.
+            - Dimension: Specific technical approach or methodology for building/rooftop segmentation
+        - **Road Segmentation** (4 repos)
+          - Definition: Repositories that segment roads or road networks from satellite or aerial imagery.
+          - Dimension: Specific infrastructure element targeted for segmentation
+        - **Sports Field Segmentation** (1 repos)
+          - Definition: Repositories that segment sports fields (e.g., tennis courts, basketball courts, baseball fields) from satellite imagery.
+          - Dimension: Specific infrastructure element targeted for segmentation
+      - **Vegetation and agriculture segmentation** (5 repos)
+        - Definition: Repositories that segment vegetation, trees, crops, orchards, or agricultural fields.
+        - Dimension: Segmentation target specificity
+        - **Tree counting and localization** (2 repos)
+          - Definition: Repositories that segment individual trees to count and locate them, often in dense forests or orchards.
+          - Dimension: Segmentation target specificity
+        - **Forest/tree cover segmentation** (2 repos)
+          - Definition: Repositories that segment areas covered by trees or forests, focusing on mapping tree cover extent rather than individual trees.
+          - Dimension: Segmentation target specificity
+        - **Orchard/agricultural field segmentation** (1 repos)
+          - Definition: Repositories that segment man-made agricultural fields, such as orchards, focusing on delineating field boundaries.
+          - Dimension: Segmentation target specificity
+      - **Water body segmentation** (2 repos)
+        - Definition: Repositories that identify and segment water bodies such as rivers, lakes, and oceans.
+        - Dimension: Segmentation target or application focus
+      - **Cloud and atmospheric segmentation** (7 repos)
+        - Definition: Repositories that detect and segment cloud cover or atmospheric phenomena in satellite imagery.
+        - Dimension: Target atmospheric phenomenon or cloud type
+        - **General cloud cover detection** (2 repos)
+          - Definition: Repositories that segment or classify all types of clouds in satellite images, typically to produce cloud masks for preprocessing or general cloud analysis.
+          - Dimension: Target atmospheric phenomenon or cloud type
+        - **Cloud organization classification** (4 repos)
+          - Definition: Repositories focused on classifying or segmenting cloud patterns based on their organization (e.g., sugar, flower, fish, gravel) as in the Kaggle 'Understanding Clouds from Satellite Images' competition.
+          - Dimension: Target atmospheric phenomenon or cloud type
+        - **Contrail detection** (1 repos)
+          - Definition: Repositories that detect and segment contrails (condensation trails from aircraft) in satellite imagery.
+          - Dimension: Target atmospheric phenomenon or cloud type
+      - **Land cover and land use classification** (4 repos)
+        - Definition: Repositories that perform pixel-level classification of land cover types (e.g., urban, forest, water, bare soil) or land use categories.
+        - Dimension: Segmentation target or application focus
+      - **General-purpose segmentation frameworks** (7 repos)
+        - Definition: Repositories that provide flexible pipelines or frameworks for segmentation of arbitrary features in satellite imagery, not tied to a specific object class.
+        - Dimension: Model architecture and training approach
+        - **Encoder-decoder with skip connections (U-Net style)** (2 repos)
+          - Definition: Frameworks that use a symmetric encoder-decoder architecture with skip connections to combine high-level semantic information with fine spatial details, commonly known as U-Net or similar variants.
+          - Dimension: Model architecture and training approach
+        - **Fully convolutional network (FCN) without skip connections** (2 repos)
+          - Definition: Frameworks that employ a fully convolutional network architecture that progressively downsamples and then upsamples feature maps without explicit skip connections, relying on learned upsampling to recover resolution.
+          - Dimension: Model architecture and training approach
+        - **Instance segmentation with Mask R-CNN** (1 repos)
+          - Definition: Frameworks that perform instance segmentation using a Mask R-CNN architecture, which extends Faster R-CNN with a branch for predicting segmentation masks on each region of interest.
+          - Dimension: Model architecture and training approach
+        - **Segment Anything Model (SAM) based** (1 repos)
+          - Definition: Frameworks that leverage the Segment Anything Model (SAM) or its variants (e.g., FastSAM) for promptable or automatic segmentation of arbitrary objects.
+          - Dimension: Model architecture and training approach
+        - **Custom PyTorch network with modular training components** (1 repos)
+          - Definition: Frameworks that provide a customizable neural network implemented in PyTorch, with modular components for loss functions, optimizers, and schedulers, allowing users to adapt the architecture to their needs.
+          - Dimension: Model architecture and training approach
+      - **Solar panel and renewable energy segmentation** (2 repos)
+        - Definition: Repositories that specifically segment solar panels or solar farms.
+        - Dimension: Segmentation target or application focus
+      - **Disaster and environmental monitoring segmentation** (2 repos)
+        - Definition: Repositories that segment features related to disaster assessment or environmental monitoring, such as erosion, urban heat islands, or flood damage.
+        - Dimension: Segmentation target or application focus
+      - **Multi-class semantic segmentation for general land features** (9 repos)
+        - Definition: Repositories that segment multiple land feature classes (e.g., buildings, roads, vegetation, water) in a single model, often using datasets like DeepGlobe or ISPRS.
+        - Dimension: Model architecture and training strategy
+        - **U-Net variants** (6 repos)
+          - Definition: Repositories that use a U-Net or closely related encoder-decoder architecture as the core segmentation model.
+          - Dimension: Model architecture variants and training strategies
+          - **Standard U-Net with basic training** (1 repos)
+            - Definition: Repositories that implement a standard U-Net architecture without significant modifications to the encoder backbone or loss functions, and use straightforward training procedures.
+            - Dimension: Model architecture variants and training strategies
+          - **U-Net with modified encoder backbone** (2 repos)
+            - Definition: Repositories that replace the standard U-Net encoder with a pre-trained or custom backbone (e.g., ResNet, InceptionResNetV2) to leverage transfer learning or improve feature extraction.
+            - Dimension: Model architecture variants and training strategies
+          - **U-Net with specialized loss functions** (1 repos)
+            - Definition: Repositories that employ custom or combined loss functions (e.g., Dice Loss, Focal Loss, Jaccard loss) to address class imbalance or improve segmentation quality.
+            - Dimension: Model architecture variants and training strategies
+          - **U-Net variants and multi-class handling** (2 repos)
+            - Definition: Repositories that use modified U-Net architectures (e.g., U-Net2) or implement multi-class segmentation with separate binary models per class.
+            - Dimension: Model architecture variants and training strategies
+        - **Multi-architecture and advanced models** (3 repos)
+          - Definition: Repositories that implement or compare multiple architectures beyond U-Net, or use a specialized network designed for joint tasks.
+          - Dimension: Model architecture and training strategy
+    - **Image Classification** (31 repos)
+      - Definition: Tools that assign a single label to an entire satellite image or patch, such as land cover type or presence of an object.
+      - Dimension: Classification approach and model architecture
+      - **Convolutional Neural Network (CNN) based classification** (20 repos)
+        - Definition: Repositories that use convolutional neural networks as the primary model for image classification, including architectures like standard CNNs, ResNet, VGG, EfficientNet, MobileNet, and custom CNN designs.
+        - Dimension: CNN architecture and training strategy
+        - **Standard CNN (custom or basic architectures)** (13 repos)
+          - Definition: Repositories that use a standard convolutional neural network architecture, either custom-built or a basic CNN without a specific well-known architectural name like ResNet or VGG.
+          - Dimension: Application domain of satellite image classification tasks
+          - **Land Cover and Land Use Classification** (4 repos)
+            - Definition: Repositories that classify satellite images into land cover or land use categories, such as forests, urban areas, agricultural land, or specific zoning types.
+            - Dimension: Application domain of satellite image classification tasks
+          - **Object and Feature Detection** (5 repos)
+            - Definition: Repositories that focus on detecting the presence of specific objects or features in satellite images, such as ships, aircraft, icebergs, or coastal damage.
+            - Dimension: Target object or feature type detected in satellite images
+            - **Ship detection** (2 repos)
+              - Definition: Repositories focused on identifying ships in satellite images.
+              - Dimension: Target object or feature type detected in satellite images
+            - **Coastal damage detection** (1 repos)
+              - Definition: Repositories focused on identifying damage to coastal areas, such as erosion or infrastructure harm, in satellite images.
+              - Dimension: Target object or feature type detected in satellite images
+            - **Iceberg detection** (1 repos)
+              - Definition: Repositories focused on distinguishing icebergs from other objects (e.g., ships) in satellite images.
+              - Dimension: Target object or feature type detected in satellite images
+            - **Aircraft and watercraft detection** (1 repos)
+              - Definition: Repositories focused on detecting both aircraft and watercraft in satellite images, often as a multi-class classification task.
+              - Dimension: Target object or feature type detected in satellite images
+          - **General Purpose or Unspecified Classification** (4 repos)
+            - Definition: Repositories that implement generic CNN-based satellite image classification without a clearly specified application domain or with a focus on methodology rather than a specific task.
+            - Dimension: Application domain of satellite image classification tasks
+        - **ResNet and variants** (6 repos)
+          - Definition: Repositories that use ResNet (Residual Network) architectures, including ResNet50, ResNet50V2, or custom residual networks, as the primary model for classification.
+          - Dimension: ResNet variant and training strategy
+          - **ResNet50 with transfer learning** (3 repos)
+            - Definition: Repositories that employ the ResNet50 architecture with pre-trained weights (typically from ImageNet) and fine-tune on satellite imagery.
+            - Dimension: ResNet variant and training strategy
+          - **Custom residual network from scratch** (1 repos)
+            - Definition: Repositories that build a residual network (ResNet-like) from scratch using basic building blocks, without using a pre-trained standard ResNet.
+            - Dimension: ResNet variant and training strategy
+          - **Multiple ResNet variants** (1 repos)
+            - Definition: Repositories that experiment with or compare multiple ResNet variants (e.g., ResNet50 and ResNet50V2) for classification.
+            - Dimension: ResNet variant and training strategy
+          - **ResNet with flexible training strategy** (1 repos)
+            - Definition: Repositories that use ResNet50 but allow for both training from scratch and transfer learning, or do not specify the initialization method.
+            - Dimension: ResNet variant and training strategy
+        - **Model compression and benchmarking** (1 repos)
+          - Definition: Repositories that focus on benchmarking multiple CNN architectures or applying model compression techniques (e.g., pruning, quantization) to reduce model size and inference time for satellite image classification.
+          - Dimension: CNN architecture and training strategy
+      - **Vision Transformer (ViT) based classification** (1 repos)
+        - Definition: Repositories that employ Vision Transformer architectures for image classification, leveraging self-attention mechanisms instead of convolutional layers.
+        - Dimension: Classification approach and model architecture
+      - **Hybrid CNN-RNN classification** (1 repos)
+        - Definition: Repositories that combine convolutional neural networks with recurrent neural networks (e.g., LSTM, GRU) for classification, often to capture spatial-spectral or sequential dependencies.
+        - Dimension: Classification approach and model architecture
+      - **Traditional machine learning classification** (5 repos)
+        - Definition: Repositories that use classical machine learning algorithms (e.g., Random Forest, logistic regression, Gaussian Mixture Models, K-means) for classification, either directly on features or on features extracted by deep models.
+        - Dimension: Classification algorithm family
+        - **Tree-based ensemble methods** (2 repos)
+          - Definition: Repositories that use decision tree ensembles, such as Random Forest, for classification.
+          - Dimension: Classification algorithm family
+        - **Clustering-based methods** (2 repos)
+          - Definition: Repositories that employ clustering algorithms (e.g., K-means, ISODATA, Gaussian Mixture Models) for classification, typically in an unsupervised or semi-supervised manner.
+          - Dimension: Classification algorithm family
+        - **Linear and generalized linear models** (1 repos)
+          - Definition: Repositories that use linear models such as logistic regression for classification.
+          - Dimension: Classification algorithm family
+      - **Unspecified or minimal description classification** (4 repos)
+        - Definition: Repositories where the classification approach is not clearly specified in the provided material, often due to missing or truncated README files. These may still be classification projects but lack sufficient detail to assign to a specific model category.
+        - Dimension: Classification approach and model architecture
+    - **Object Detection** (19 repos)
+      - Definition: Tools that locate and identify specific objects within satellite images, typically providing bounding boxes.
+      - Dimension: Target object type for detection
+      - **Vehicles** (7 repos)
+        - Definition: Detection of cars, ships, aircraft, or other vehicles in satellite or aerial imagery.
+        - Dimension: Detection approach
+        - **Supervised deep learning** (4 repos)
+          - Definition: Repositories that use fully supervised deep learning models trained on annotated data to detect vehicles.
+          - Dimension: Detection approach
+        - **Specialized deep learning for satellite video** (3 repos)
+          - Definition: Repositories that employ deep learning models specifically designed for detecting moving vehicles in satellite video, often incorporating temporal or spatio-temporal information and addressing challenges like small object size and dense clustering.
+          - Dimension: Detection approach
+      - **Buildings and Infrastructure** (6 repos)
+        - Definition: Detection of man-made structures such as buildings, houses, or specific facility types.
+        - Dimension: Specific man-made structure type detected
+        - **Swimming Pool Detection** (1 repos)
+          - Definition: Tools for detecting and segmenting swimming pools in aerial or satellite imagery.
+          - Dimension: Specific man-made structure type detected
+        - **Road and Transportation Infrastructure Detection** (1 repos)
+          - Definition: Tools for detecting roads, highways, and related transportation features in satellite imagery.
+          - Dimension: Specific man-made structure type detected
+        - **Building Footprint Detection** (2 repos)
+          - Definition: Tools for extracting building outlines or footprints from satellite and aerial imagery.
+          - Dimension: Specific man-made structure type detected
+        - **Sports Facility Detection** (1 repos)
+          - Definition: Tools for detecting sports-related facilities, such as tennis courts, in overhead imagery.
+          - Dimension: Specific man-made structure type detected
+        - **Energy Infrastructure Detection** (1 repos)
+          - Definition: Tools for detecting energy-related installations, such as solar panels, in satellite imagery.
+          - Dimension: Specific man-made structure type detected
+      - **Natural Features and Landmarks** (3 repos)
+        - Definition: Detection of natural objects or terrain features, such as trees, burial mounds, or landmines.
+        - Dimension: Target object type for detection
+      - **General Object Detection** (3 repos)
+        - Definition: Frameworks or projects not specialized to a single object type, applicable to multiple or unspecified objects.
+        - Dimension: Target object type for detection
+    - **Change Detection** (6 repos)
+      - Definition: Tools that identify differences between satellite images taken at different times or under different conditions.
+      - Dimension: Change detection methodology
+      - **Classical image processing** (2 repos)
+        - Definition: Uses traditional image processing techniques such as edge detection, thresholding, image differencing, and structural similarity indices to identify changes.
+        - Dimension: Change detection methodology
+      - **Machine learning / deep learning** (1 repos)
+        - Definition: Employs machine learning or deep learning models, such as convolutional neural networks, LSTMs, or self-supervised learning, to detect changes.
+        - Dimension: Change detection methodology
+      - **Feature-based registration and matching** (1 repos)
+        - Definition: Focuses on aligning images through feature detection and matching (e.g., ORB) to enable change detection, often as a preliminary step.
+        - Dimension: Change detection methodology
+      - **Platform-specific / integrated workflow** (1 repos)
+        - Definition: Leverages specific platforms or cloud services like Google Earth Engine for change detection, often integrating multiple data sources and exporting results.
+        - Dimension: Change detection methodology
+      - **Application-oriented with undefined methodology** (1 repos)
+        - Definition: Aims to derive domain-specific insights (e.g., economic) from satellite change detection, but the technical methodology is not clearly specified in the repository.
+        - Dimension: Change detection methodology
+    - **Image Enhancement and Restoration** (16 repos)
+      - Definition: Tools that improve the quality of satellite images, including denoising, super-resolution, pansharpening, and reconstruction of missing data.
+      - Dimension: Specific enhancement/restoration technique or task
+      - **Super-Resolution** (6 repos)
+        - Definition: Techniques that increase the spatial resolution of satellite imagery, generating high-resolution images from low-resolution inputs, often using deep learning models.
+        - Dimension: Data type and processing domain of super-resolution
+        - **Single-image super-resolution** (3 repos)
+          - Definition: Repositories that perform super-resolution on individual satellite images without utilizing temporal or multi-frame information.
+          - Dimension: Data type and processing domain of super-resolution
+        - **Multi-frame / video super-resolution** (2 repos)
+          - Definition: Repositories that exploit multiple frames of the same scene (including video sequences) to produce a super-resolved image or video.
+          - Dimension: Data type and processing domain of super-resolution
+        - **Sensor-specific translation super-resolution** (1 repos)
+          - Definition: Repositories that focus on translating imagery from one specific satellite sensor to another with higher resolution, often using paired datasets.
+          - Dimension: Data type and processing domain of super-resolution
+      - **Denoising** (2 repos)
+        - Definition: Techniques that remove noise from satellite imagery, including sensor noise, transmission noise, or artifacts like vertical lines.
+        - Dimension: Specific enhancement/restoration technique or task
+      - **Pansharpening** (1 repos)
+        - Definition: Techniques that fuse a high-resolution panchromatic image with lower-resolution multispectral imagery to produce a high-resolution multispectral image.
+        - Dimension: Specific enhancement/restoration technique or task
+      - **Dehazing** (1 repos)
+        - Definition: Techniques that remove atmospheric haze from satellite images to improve clarity and visibility.
+        - Dimension: Specific enhancement/restoration technique or task
+      - **Missing Data Reconstruction** (2 repos)
+        - Definition: Techniques that fill in missing or corrupted regions in satellite imagery, such as dropouts or gaps caused by sensor failures.
+        - Dimension: Specific enhancement/restoration technique or task
+      - **Radiometric Correction** (1 repos)
+        - Definition: Techniques that correct radiometric distortions in satellite imagery, such as altitude, aspect, and slope effects in thermal infrared data.
+        - Dimension: Specific enhancement/restoration technique or task
+      - **Cloud Removal** (1 repos)
+        - Definition: Techniques that remove clouds and their shadows from satellite image time series to reveal the underlying surface.
+        - Dimension: Specific enhancement/restoration technique or task
+      - **General Visual Enhancement** (2 repos)
+        - Definition: Techniques that improve the visual quality of satellite imagery through operations like RGB compositing, brightening, or artifact hiding without fitting into more specific categories.
+        - Dimension: Specific enhancement/restoration technique or task
+    - **Image-to-Image Translation** (7 repos)
+      - Definition: Tools that transform satellite images from one representation to another, such as converting satellite photos to maps or stylistic renderings.
+      - Dimension: Image-to-Image Translation Method
+      - **GAN-based Image-to-Image Translation** (4 repos)
+        - Definition: Repositories that use Generative Adversarial Networks (GANs) to translate satellite images from one representation to another. This includes vanilla GANs, conditional GANs (cGANs), and specific architectures like Pix2Pix.
+        - Dimension: Image-to-Image Translation Method
+      - **Diffusion Model-based Image Generation** (1 repos)
+        - Definition: Repositories that employ diffusion models, such as Stable Diffusion with ControlNet, for conditional image generation from satellite-related inputs.
+        - Dimension: Image-to-Image Translation Method
+      - **Unspecified Deep Generative Model** (2 repos)
+        - Definition: Repositories that apply deep generative models for image-to-image translation but do not specify the exact architecture or method in the available documentation.
+        - Dimension: Image-to-Image Translation Method
+    - **Data Access and Retrieval** (18 repos)
+      - Definition: Tools that facilitate downloading, fetching, or accessing satellite imagery from various sources or APIs.
+      - Dimension: Data source/API used for satellite imagery retrieval
+      - **Sentinel-specific (non-GEE)** (5 repos)
+        - Definition: Tools that retrieve or process Sentinel satellite data (Sentinel-1, Sentinel-2, etc.) from official or dedicated sources other than Google Earth Engine, such as Copernicus SciHub, SentinelHub, or Amazon Earth Search STAC.
+        - Dimension: Sentinel data access method/provider
+        - **Copernicus SciHub API** (2 repos)
+          - Definition: Tools that use the Copernicus Open Access Hub (SciHub) API to query and download Sentinel products.
+          - Dimension: Sentinel data access method/provider
+        - **SentinelHub API** (2 repos)
+          - Definition: Tools that use the SentinelHub service (including WMS, WCS, Processing API) for satellite imagery retrieval and processing.
+          - Dimension: Sentinel data access method/provider
+        - **Amazon Earth Search STAC API** (1 repos)
+          - Definition: Tools that query and retrieve Sentinel data from the Amazon Earth Search STAC API.
+          - Dimension: Sentinel data access method/provider
+      - **Landsat-specific (non-GEE)** (2 repos)
+        - Definition: Tools that retrieve Landsat satellite imagery from sources other than Google Earth Engine, such as USGS or other Landsat-specific archives.
+        - Dimension: Data source/API used for satellite imagery retrieval
+      - **Other specific satellite/source** (7 repos)
+        - Definition: Tools that retrieve imagery from a specific satellite or source other than Sentinel or Landsat, such as GOES, Himawari, PRISMA, ENSAT, or generic tile services.
+        - Dimension: Specific satellite or tile service source for imagery retrieval
+        - **Google Maps / Google APIs** (1 repos)
+          - Definition: Tools that retrieve imagery or geographical data from Google Maps or other Google APIs (e.g., Street View, Places).
+          - Dimension: Specific satellite or tile service source for imagery retrieval
+        - **Bing Maps Tile System** (1 repos)
+          - Definition: Tools that retrieve aerial or satellite imagery using the Bing Map Tile System (quadkey-based tile retrieval).
+          - Dimension: Specific satellite or tile service source for imagery retrieval
+        - **ENSAT (Himawari-8/9 AHI)** (1 repos)
+          - Definition: Tools that process or retrieve imagery from the ENSAT system, which is based on the Advanced Himawari Imager (AHI) on Himawari-8/9.
+          - Dimension: Specific satellite or tile service source for imagery retrieval
+        - **PRISMA** (1 repos)
+          - Definition: Tools that handle data from the PRISMA hyperspectral satellite mission.
+          - Dimension: Specific satellite or tile service source for imagery retrieval
+        - **MapTiler / Generic Tile Services** (1 repos)
+          - Definition: Tools that retrieve satellite imagery from MapTiler or other configurable tile providers using REST APIs.
+          - Dimension: Specific satellite or tile service source for imagery retrieval
+        - **Himawari-8** (1 repos)
+          - Definition: Tools that download real-time images from the Himawari-8 geostationary weather satellite directly from JMA.
+          - Dimension: Specific satellite or tile service source for imagery retrieval
+        - **GOES-R (GOES-16/18)** (1 repos)
+          - Definition: Tools that download and process GOES-R series satellite data, especially from Google Cloud Platform.
+          - Dimension: Specific satellite or tile service source for imagery retrieval
+      - **Google Earth Engine-based** (4 repos)
+        - Definition: Tools that retrieve satellite imagery through Google Earth Engine, irrespective of the specific satellite mission, leveraging GEE's API and platform.
+        - Dimension: Data source/API used for satellite imagery retrieval
+    - **Image Stitching and Mosaicking** (2 repos)
+      - Definition: Tools that combine multiple satellite image tiles or patches into a single, larger composite image.
+      - Dimension: Primary functional purpose of satellite image processing and analysis tools
+    - **Visualization and Interactive Tools** (13 repos)
+      - Definition: Tools that provide visualization of satellite imagery or interactive exploration, including desktop globes, web applications, and plugins for GIS software.
+      - Dimension: Primary interaction paradigm and target user environment
+      - **Web Applications** (6 repos)
+        - Definition: Browser-based applications that provide interactive visualization, typically served over HTTP and requiring a web browser to use.
+        - Dimension: Primary functional purpose of the web application
+        - **Interactive imagery exploration and manipulation** (3 repos)
+          - Definition: Applications that allow users to browse, view, and interact with satellite imagery through map controls, zooming, panning, and sometimes cropping or selecting areas.
+          - Dimension: Primary functional purpose of the web application
+        - **Spectral response visualization and analysis** (1 repos)
+          - Definition: Applications focused on plotting and comparing spectral response curves of satellite sensors against ground target reflectances, enabling detailed examination of spectral characteristics.
+          - Dimension: Primary functional purpose of the web application
+        - **Time-lapse generation and temporal visualization** (1 repos)
+          - Definition: Applications that create animated time-lapses from satellite imagery over a user-defined area and time range, often with playback controls and export options.
+          - Dimension: Primary functional purpose of the web application
+        - **Imagery retrieval and analysis platform** (1 repos)
+          - Definition: Applications that integrate with backend services (e.g., Google Earth Engine) to retrieve satellite imagery based on user requests, often with a database for user data and planned features for analysis and management.
+          - Dimension: Primary functional purpose of the web application
+      - **Desktop Applications** (2 repos)
+        - Definition: Standalone applications that run natively on a desktop operating system (e.g., Windows, macOS) and provide interactive visualization, often with 3D capabilities.
+        - Dimension: Primary interaction paradigm and target user environment
+      - **Notebooks and Scripts** (3 repos)
+        - Definition: Jupyter notebooks or standalone scripts that generate visualizations as part of a data processing workflow, typically run by the user in a computational environment.
+        - Dimension: Primary interaction paradigm and target user environment
+      - **Libraries and Packages** (1 repos)
+        - Definition: Reusable software libraries or packages that provide functions for visualization, intended to be imported and used within other programs.
+        - Dimension: Primary interaction paradigm and target user environment
+      - **System Utilities and Daemons** (1 repos)
+        - Definition: Background processes or utilities that automatically update visualizations (e.g., desktop wallpaper) without direct user interaction beyond setup.
+        - Dimension: Primary interaction paradigm and target user environment
+    - **Specialized Analysis and Prediction** (27 repos)
+      - Definition: Tools that perform specific analytical tasks on satellite imagery beyond standard segmentation/classification, such as forecasting, regression, or domain-specific feature extraction.
+      - Dimension: By specific analytical task
+      - **Forecasting and temporal prediction** (3 repos)
+        - Definition: Tools that predict future states or values from satellite imagery, including time-series forecasting and future image generation.
+        - Dimension: By specific analytical task
+      - **Regression for continuous variable estimation** (5 repos)
+        - Definition: Tools that estimate continuous variables (e.g., wind speed, biophysical parameters, pixel value mapping) from satellite imagery using regression techniques.
+        - Dimension: By target variable domain in continuous estimation from satellite imagery
+        - **Meteorological variable estimation** (1 repos)
+          - Definition: Tools that estimate atmospheric or weather-related continuous variables from satellite imagery.
+          - Dimension: By target variable domain in continuous estimation from satellite imagery
+        - **Biophysical and ecological variable estimation** (3 repos)
+          - Definition: Tools that estimate continuous biophysical or ecological variables related to vegetation, water bodies, or ecosystems from satellite imagery.
+          - Dimension: By target variable domain in continuous estimation from satellite imagery
+        - **Image value mapping and transformation** (1 repos)
+          - Definition: Tools that map satellite image pixel values from one representation to another, such as precision reduction or color space transformation.
+          - Dimension: By target variable domain in continuous estimation from satellite imagery
+      - **Domain-specific feature extraction** (3 repos)
+        - Definition: Tools that extract specialized features or metrics for particular domains (e.g., geology, urban, ocean, vegetation) beyond standard indices.
+        - Dimension: By specific analytical task
+      - **Image matching and retrieval** (4 repos)
+        - Definition: Tools that perform similarity-based matching or retrieval of satellite images, including content-based retrieval and cross-view geolocalization.
+        - Dimension: By specific analytical task
+      - **Specialized geospatial analysis** (3 repos)
+        - Definition: Tools that perform specialized geospatial analysis tasks such as connectivity planning, urban area delineation, or image registration.
+        - Dimension: By specific analytical task
+      - **Utility and general-purpose analysis** (9 repos)
+        - Definition: Tools that provide a collection of analysis functions or utilities for satellite imagery without a single dominant specialized task.
+        - Dimension: Primary type of analysis utility provided
+        - **General-purpose geospatial analysis toolkits** (3 repos)
+          - Definition: Comprehensive libraries or toolboxes offering a wide range of processing and analysis functions across multiple data types and workflows.
+          - Dimension: Primary type of analysis utility provided
+        - **Specialized index or metric calculators** (2 repos)
+          - Definition: Tools focused on computing specific spectral indices or metrics, such as NDVI, or performing targeted statistical analyses.
+          - Dimension: Primary type of analysis utility provided
+        - **Platform-specific processing scripts** (1 repos)
+          - Definition: Scripts or code designed to run within a specific platform or environment, such as Google Earth Engine, for a particular analysis task.
+          - Dimension: Primary type of analysis utility provided
+        - **Domain-specific validation and extraction tools** (2 repos)
+          - Definition: Tools for specific validation or extraction tasks in a particular domain, such as ocean color match-up validation or aerosol simulation.
+          - Dimension: Primary type of analysis utility provided
+        - **Exploratory data analysis scripts** (1 repos)
+          - Definition: Simple scripts or notebooks for performing initial exploration and basic analysis on satellite imagery, often for a specific purpose like vegetation cover estimation.
+          - Dimension: Primary type of analysis utility provided
+    - **Dataset and Benchmark** (4 repos)
+      - Definition: Repositories that provide datasets, benchmarks, or curated lists of satellite imagery resources for research and development.
+      - Dimension: Primary functional purpose of satellite image processing and analysis tools
+    - **General Processing Pipeline** (1 repos)
+      - Definition: Tools that provide an end-to-end satellite image processing pipeline integrating multiple stages such as preprocessing, analysis, and postprocessing without a single dominant function.
+      - Dimension: Primary functional purpose of satellite image processing and analysis tools
+  - **Satellite Orbit and Constellation Simulation** (117 repos)
+    - Definition: Software for predicting, simulating, and visualizing satellite orbits and constellations.
+    - Dimension: Primary functional purpose of the satellite orbit and constellation simulation software
+    - **Orbit Propagation and Determination** (22 repos)
+      - Definition: Software focused on computing satellite orbits from orbital elements or observations, including numerical propagation, orbit determination, and comparison of propagation methods.
+      - Dimension: Primary computational approach for orbit propagation and determination
+      - **Analytical propagation using SGP4/TLE** (5 repos)
+        - Definition: Software that computes satellite positions and velocities using the Simplified General Perturbations (SGP4) model or similar analytical propagation based on Two-Line Element (TLE) sets.
+        - Dimension: Primary function or application purpose of the SGP4/TLE-based analytical propagation software
+        - **Core propagation library** (1 repos)
+          - Definition: Software that provides the core SGP4 propagation algorithm as a reusable library or module, without additional application-specific features.
+          - Dimension: Primary function or application purpose of the SGP4/TLE-based analytical propagation software
+        - **Orbit computation utility** (2 repos)
+          - Definition: Software that uses SGP4/TLE to compute satellite orbits as a standalone utility or package, often providing a simple interface for users to get orbital data without extensive additional features.
+          - Dimension: Primary function or application purpose of the SGP4/TLE-based analytical propagation software
+        - **Satellite tracking and visualization tool** (1 repos)
+          - Definition: Software that not only propagates orbits but also provides tracking capabilities, often including user interfaces, visualization, or integration with hardware sensors for real-time or interactive tracking.
+          - Dimension: Primary function or application purpose of the SGP4/TLE-based analytical propagation software
+        - **Integrated simulation framework** (1 repos)
+          - Definition: Software that incorporates SGP4-based orbit propagation as part of a broader simulation environment, often including other models like attitude dynamics, geomagnetic fields, or sensor simulations.
+          - Dimension: Primary function or application purpose of the SGP4/TLE-based analytical propagation software
+      - **Numerical propagation from orbital elements** (7 repos)
+        - Definition: Software that propagates satellite orbits by numerically integrating the equations of motion, often starting from classical orbital elements or state vectors, and may include perturbations like J2.
+        - Dimension: Orbital dynamics modeling approach
+        - **Keplerian two-body only** (4 repos)
+          - Definition: Propagation based solely on the ideal two-body problem, considering only the central body's point-mass gravity and no perturbations.
+          - Dimension: Orbital dynamics modeling approach
+        - **Two-body with J2 perturbation** (3 repos)
+          - Definition: Propagation that includes the J2 zonal harmonic term to model Earth's oblateness in addition to the central gravity.
+          - Dimension: Orbital dynamics modeling approach
+      - **Orbit determination from observations** (5 repos)
+        - Definition: Software that determines orbital elements or state vectors from observational data (e.g., angles, ranges) using methods like Gibbs, Gauss, or filtering algorithms.
+        - Dimension: Primary method or algorithm used for orbit determination
+        - **Classical geometric methods** (2 repos)
+          - Definition: Repositories that use traditional geometric algorithms such as Gibbs or Gauss methods to determine orbits from a small set of observations (e.g., three position vectors or angles).
+          - Dimension: Primary method or algorithm used for orbit determination
+        - **Statistical estimation and filtering** (2 repos)
+          - Definition: Repositories that employ statistical estimation or filtering algorithms (e.g., least squares, Kalman filters, batch estimators) to determine orbits, often processing multiple observations or noisy data.
+          - Dimension: Primary method or algorithm used for orbit determination
+        - **TLE generation and update** (1 repos)
+          - Definition: Repositories focused on generating or updating Two-Line Element (TLE) sets from observational data, often using specialized fitting routines.
+          - Dimension: Primary method or algorithm used for orbit determination
+      - **Ephemeris-based position and Doppler calculation** (3 repos)
+        - Definition: Software that computes satellite position and/or Doppler shift directly from ephemeris data, without performing propagation or determination.
+        - Dimension: Primary computational approach for orbit propagation and determination
+      - **General satellite analysis and utilities** (2 repos)
+        - Definition: Miscellaneous scripts, notebooks, or tools for satellite-related analysis that may include orbit computations as part of broader functionality.
+        - Dimension: Primary computational approach for orbit propagation and determination
+    - **Visualization and 3D Rendering** (32 repos)
+      - Definition: Software whose main purpose is to visually represent satellite orbits, positions, or constellations, often in 2D or 3D, using tools like WebGL, Three.js, Cesium, or custom renderers.
+      - Dimension: Rendering paradigm and interaction style
+      - **2D Map and Chart Visualization** (8 repos)
+        - Definition: Visualizations that render satellite positions, ground tracks, or orbital parameters on a flat 2D map (e.g., world map, polar plot) or as static charts/plots.
+        - Dimension: Visualization medium and output format
+        - **Static charts and plots** (3 repos)
+          - Definition: Repositories that generate non-interactive, static visualizations such as scatter plots, line charts, or polar plots, typically saved as image files or displayed in a figure window.
+          - Dimension: Visualization medium and output format
+        - **Interactive map overlays** (3 repos)
+          - Definition: Repositories that overlay satellite tracks or positions on an interactive 2D map, allowing user interaction such as panning, zooming, or clicking for details.
+          - Dimension: Visualization medium and output format
+        - **Live/real-time visual dashboards** (2 repos)
+          - Definition: Repositories that provide a dynamic, continuously updating visual display of satellite positions or ground tracks, often in a GUI or web interface, reflecting current or near-real-time data.
+          - Dimension: Visualization medium and output format
+      - **3D Globe and Scene Visualization** (12 repos)
+        - Definition: Visualizations that render satellites and their orbits on a 3D Earth globe or in a 3D space scene, often using WebGL, Three.js, Cesium, or OpenGL.
+        - Dimension: Rendering technology and platform
+        - **Web-based with Three.js** (4 repos)
+          - Definition: Repositories that use the Three.js JavaScript library for 3D rendering in a web browser.
+          - Dimension: Rendering technology and platform
+        - **Web-based with Cesium** (2 repos)
+          - Definition: Repositories that use the CesiumJS library for 3D geospatial visualization in a web browser.
+          - Dimension: Rendering technology and platform
+        - **Web-based with other JavaScript 3D libraries** (2 repos)
+          - Definition: Repositories that use a JavaScript 3D library other than Three.js or Cesium, such as Babylon.js, or use raw WebGL.
+          - Dimension: Rendering technology and platform
+        - **Desktop or native application** (1 repos)
+          - Definition: Repositories that are not web-based and instead run as desktop or native applications, often using OpenGL or other native graphics APIs.
+          - Dimension: Rendering technology and platform
+        - **Unspecified or minimal rendering technology** (3 repos)
+          - Definition: Repositories that do not specify the rendering technology in the provided information, or use a minimal/unspecified approach.
+          - Dimension: Rendering technology and platform
+      - **Augmented Reality and Physical Overlay** (3 repos)
+        - Definition: Visualizations that overlay satellite positions onto a physical object or real-world view, such as projecting onto a physical globe or using mobile AR.
+        - Dimension: Rendering paradigm and interaction style
+      - **Dashboard and Data-Driven Application** (9 repos)
+        - Definition: Visualizations presented as dashboards or data analysis applications, often combining multiple views (maps, charts, tables) and interactive data exploration.
+        - Dimension: Primary presentation and interaction paradigm of the dashboard or data-driven application
+        - **Web-based Interactive Visualization** (6 repos)
+          - Definition: Browser-based applications that render satellite trajectories or related data using web technologies (e.g., React, D3.js) with interactive features such as hover, click, filtering, or real-time updates.
+          - Dimension: Primary visualization content and target celestial objects
+          - **Solar System Visualization** (1 repos)
+            - Definition: Visualizations that focus on the Sun, planets, and their natural satellites within the solar system.
+            - Dimension: Primary visualization content and target celestial objects
+          - **Earth Satellite Constellation Visualization** (5 repos)
+            - Definition: Visualizations that focus on artificial satellites orbiting Earth, particularly large constellations such as Starlink.
+            - Dimension: Primary visualization technique and data representation method
+            - **Trajectory path rendering** (1 repos)
+              - Definition: Visualizations that render satellite orbits as continuous lines or curves on a map or 3D globe, emphasizing the path itself.
+              - Dimension: Primary visualization technique and data representation method
+            - **Dashboard with multiple views** (4 repos)
+              - Definition: Visualizations that combine multiple views (e.g., map, charts, tables) into a dashboard interface, providing a comprehensive overview.
+              - Dimension: Primary visualization technique and data representation method
+        - **Mobile Application** (1 repos)
+          - Definition: Native or cross-platform mobile applications designed for satellite tracking or visualization, typically with offline-first behavior, local database, and mobile-specific UI patterns.
+          - Dimension: Primary presentation and interaction paradigm of the dashboard or data-driven application
+        - **Analysis and ETL Workspace** (2 repos)
+          - Definition: Repositories focused on data processing, exploration, and analysis of satellite data, typically using Jupyter notebooks or analysis scripts. Visualization may be produced as part of the analysis, but the primary deliverable is the analytical work, not a standalone interactive application.
+          - Dimension: Primary presentation and interaction paradigm of the dashboard or data-driven application
+    - **Real-Time Tracking and Pass Prediction** (17 repos)
+      - Definition: Software designed to track live satellite positions, predict passes over a location, or provide notifications/alerts for satellite visibility, often using TLE data and user location.
+      - Dimension: Primary functional focus of real-time tracking and pass prediction software
+      - **Live Position Tracking** (4 repos)
+        - Definition: Software focused on continuously determining and displaying the current position of satellites in real time.
+        - Dimension: Primary functional focus of real-time tracking and pass prediction software
+      - **Pass Prediction** (4 repos)
+        - Definition: Software that computes future satellite passes over a specified observer location, often producing schedules or lists of upcoming passes.
+        - Dimension: Primary functional focus of real-time tracking and pass prediction software
+      - **Overhead Notification and Alerting** (2 repos)
+        - Definition: Software that monitors satellite positions and alerts users when a satellite is overhead or within a specified proximity, often in real time.
+        - Dimension: Primary functional focus of real-time tracking and pass prediction software
+      - **Integrated Tracking and Prediction Suites** (4 repos)
+        - Definition: Software that provides comprehensive capabilities including real-time tracking, pass prediction, and often additional features like antenna control or visualization, serving as a multi-purpose tool.
+        - Dimension: Primary functional focus of real-time tracking and pass prediction software
+      - **Web Scraping and Data Retrieval** (3 repos)
+        - Definition: Software whose primary purpose is to obtain satellite position or pass data from web sources, often by scraping or API consumption, with minimal processing or display.
+        - Dimension: Primary functional focus of real-time tracking and pass prediction software
+    - **Constellation and Network Simulation** (14 repos)
+      - Definition: Software for simulating entire satellite constellations or networks, including coverage analysis, routing, inter-satellite links, and system-level performance evaluation.
+      - Dimension: Primary simulation focus within constellation/network simulation
+      - **Coverage and visibility analysis** (3 repos)
+        - Definition: Repositories focused on computing and analyzing satellite coverage of ground points, regions, or other satellites, including visibility windows, access intervals, and coverage statistics.
+        - Dimension: Primary simulation focus within constellation/network simulation
+      - **Constellation design and visualization** (3 repos)
+        - Definition: Repositories that enable the creation, modeling, and interactive visualization of satellite constellation geometries, often with a focus on orbital arrangement and visual representation of coverage zones or links.
+        - Dimension: Primary simulation focus within constellation/network simulation
+      - **Network simulation and protocol evaluation** (5 repos)
+        - Definition: Repositories that simulate the communication network formed by satellites, including routing, inter-satellite links, handovers, and protocol performance, often using discrete-event or packet-level simulation frameworks.
+        - Dimension: Simulation approach and tooling
+        - **Custom-built simulators** (2 repos)
+          - Definition: Repositories that implement their own simulation logic from scratch, typically in a high-level language, without relying on a dedicated network simulation framework.
+          - Dimension: Simulation approach and tooling
+        - **Framework-based network simulators** (2 repos)
+          - Definition: Repositories that build upon existing discrete-event or packet-level network simulation frameworks to model satellite networks, leveraging their protocol stacks and event scheduling.
+          - Dimension: Simulation approach and tooling
+        - **Emulation and testbed environments** (1 repos)
+          - Definition: Repositories that provide a containerized or virtualized environment to emulate satellite network conditions and test distributed algorithms, rather than simulating the entire network stack.
+          - Dimension: Simulation approach and tooling
+      - **Mission-level analysis and specialized applications** (3 repos)
+        - Definition: Repositories that perform higher-level analyses or simulations for specific mission objectives, such as data delivery probability, federated learning over satellite swarms, or constellation performance metrics beyond basic coverage.
+        - Dimension: Primary simulation focus within constellation/network simulation
+    - **Attitude Control and Dynamics** (7 repos)
+      - Definition: Software focused on simulating or controlling satellite attitude, including quaternion-based controllers, attitude dynamics integration, and closed-loop control systems.
+      - Dimension: Primary functional focus within attitude control and dynamics
+      - **Mathematical and Computational Foundations** (1 repos)
+        - Definition: Repositories that provide core mathematical or computational building blocks for attitude dynamics, such as matrix and quaternion libraries, without implementing full control loops or simulations.
+        - Dimension: Primary functional focus within attitude control and dynamics
+      - **Numerical Integration Methods** (1 repos)
+        - Definition: Repositories that focus on algorithms for numerically integrating attitude dynamics equations, often emphasizing structure-preserving or specialized integrators.
+        - Dimension: Primary functional focus within attitude control and dynamics
+      - **Closed-Loop Attitude Control Simulation** (3 repos)
+        - Definition: Repositories that simulate closed-loop attitude control systems, typically involving a controller (e.g., PD, quaternion feedback) and a satellite dynamics model, with the goal of stabilizing or tracking a desired attitude.
+        - Dimension: Primary functional focus within attitude control and dynamics
+      - **Closed-Loop Orbit Control Simulation** (2 repos)
+        - Definition: Repositories that simulate closed-loop orbit control systems, where the focus is on maintaining or adjusting the satellite's orbital trajectory rather than its attitude.
+        - Dimension: Primary functional focus within attitude control and dynamics
+    - **Mission Analysis and Planning** (13 repos)
+      - Definition: Software for mission-level analysis such as collision avoidance, intercept/rendezvous planning, observation scheduling, or coverage planning for specific mission objectives.
+      - Dimension: Mission analysis and planning task type
+      - **Conjunction and collision risk assessment** (4 repos)
+        - Definition: Software that evaluates the risk of collisions between satellites or other space objects, typically by analyzing orbital data and computing close approaches.
+        - Dimension: Mission analysis and planning task type
+      - **Intercept and rendezvous planning** (1 repos)
+        - Definition: Software that plans trajectories for a satellite to intercept or rendezvous with another satellite or target, often involving orbital maneuver calculations.
+        - Dimension: Mission analysis and planning task type
+      - **Observation scheduling and coverage planning** (2 repos)
+        - Definition: Software that schedules satellite observations, coordinates ground-based activities with satellite passes, or plans coverage for specific mission objectives.
+        - Dimension: Mission analysis and planning task type
+      - **Orbital lifetime and decay analysis** (1 repos)
+        - Definition: Software that analyzes or predicts the orbital lifetime of satellites, including orbital decay modeling and reentry analysis.
+        - Dimension: Mission analysis and planning task type
+      - **Mission simulation and visualization** (4 repos)
+        - Definition: Software that simulates satellite missions, trajectories, or specific mission scenarios (e.g., lunar impact) for analysis or visualization purposes.
+        - Dimension: Mission analysis and planning task type
+      - **Satellite maneuver and anomaly detection** (1 repos)
+        - Definition: Software that detects or classifies satellite maneuvers or anomalies from orbital data, often using machine learning or pattern recognition.
+        - Dimension: Mission analysis and planning task type
+    - **Data Services and Libraries** (9 repos)
+      - Definition: Software that provides APIs, libraries, or data access services for satellite orbital data, such as TLE retrieval, propagation libraries, or backend services for other applications.
+      - Dimension: Primary service type provided by the data service or library
+      - **TLE Data Retrieval** (2 repos)
+        - Definition: Repositories that provide APIs or scripts for fetching or serving Two-Line Element (TLE) data from external sources.
+        - Dimension: Primary service type provided by the data service or library
+      - **Orbit Propagation Library** (3 repos)
+        - Definition: Libraries that implement orbit propagation algorithms, typically SGP4/SDP4, to compute satellite positions and velocities from TLE data.
+        - Dimension: Primary service type provided by the data service or library
+      - **Backend Service with Propagation** (2 repos)
+        - Definition: Backend applications that combine TLE retrieval and propagation to serve computed satellite data (e.g., positions, visibility) through HTTP endpoints.
+        - Dimension: Primary service type provided by the data service or library
+      - **Coverage Calculation Utility** (1 repos)
+        - Definition: Utilities focused on geometric calculations related to satellite coverage, such as footprint area and coverage rate.
+        - Dimension: Primary service type provided by the data service or library
+      - **Orbit Data Scraper and Metrics Generator** (1 repos)
+        - Definition: Scripts that scrape orbital data and produce time-series metrics for satellite positions.
+        - Dimension: Primary service type provided by the data service or library
+    - **Educational and Experimental** (3 repos)
+      - Definition: Software created for learning, teaching, or experimenting with orbital mechanics, often with simple models, tutorials, or hackathon projects.
+      - Dimension: Primary functional purpose of the satellite orbit and constellation simulation software
+  - **Satellite Mission Operations and Control** (23 repos)
+    - Definition: Software for managing satellite missions, including scheduling, tasking, and flight software.
+    - Dimension: Function within satellite mission operations and control
+    - **Flight Software** (7 repos)
+      - Definition: Software that runs onboard the satellite or its deployable components (e.g., payloads) to control hardware, manage subsystems, and execute mission tasks.
+      - Dimension: Primary function within flight software
+      - **On-Board Data Handling (OBDH)** (1 repos)
+        - Definition: Software responsible for managing data flow between subsystems, storing telemetry, and handling commands from the ground.
+        - Dimension: Primary function within flight software
+      - **Attitude Determination and Control System (ADCS)** (2 repos)
+        - Definition: Software that determines and controls the spacecraft's orientation using sensors and actuators.
+        - Dimension: Primary function within flight software
+      - **Payload Control and Data Processing** (2 repos)
+        - Definition: Software that manages payload operations, including data acquisition, processing, and instrument-specific tasks.
+        - Dimension: Primary function within flight software
+      - **Subsystem Control (e.g., Power, Thermal)** (1 repos)
+        - Definition: Software dedicated to controlling a specific satellite subsystem, such as electrical power or thermal regulation.
+        - Dimension: Primary function within flight software
+      - **General Flight Software Framework** (1 repos)
+        - Definition: Software that provides a broad set of flight software functions or serves as a framework for mission-specific development.
+        - Dimension: Primary function within flight software
+    - **Ground Control and Operations** (5 repos)
+      - Definition: Software used on the ground to command, monitor, and manage satellites or constellations. This includes mission control systems, scheduling tools, telemetry processing, and ground station interfaces.
+      - Dimension: Primary functionality within ground control and operations
+      - **Mission Planning and Scheduling** (1 repos)
+        - Definition: Software that focuses on planning, scheduling, and tasking satellite activities and resources.
+        - Dimension: Primary functionality within ground control and operations
+      - **Event Management and Tracking** (1 repos)
+        - Definition: Software that manages and tracks discrete events or occurrences related to satellite operations.
+        - Dimension: Primary functionality within ground control and operations
+      - **Mission Control and Command** (1 repos)
+        - Definition: Software that provides command and control capabilities for satellites, including sending commands and monitoring telemetry.
+        - Dimension: Primary functionality within ground control and operations
+      - **Integrated Operations Framework** (2 repos)
+        - Definition: Software that provides a comprehensive, multi-functional framework for ground operations, often spanning multiple aspects such as command, telemetry, and ground station management.
+        - Dimension: Primary functionality within ground control and operations
+    - **Simulation and Modeling** (6 repos)
+      - Definition: Software that simulates satellite dynamics, environment, or mission scenarios for analysis, design, testing, or training purposes.
+      - Dimension: Simulation purpose and application focus within satellite modeling
+      - **Thermal Simulation** (1 repos)
+        - Definition: Simulation focused on predicting thermal behavior of spacecraft components or surfaces.
+        - Dimension: Simulation purpose and application focus within satellite modeling
+      - **Mission Design and Analysis** (1 repos)
+        - Definition: Tools for overall satellite mission design, including orbit modeling, subsystem sizing, and trade studies.
+        - Dimension: Simulation purpose and application focus within satellite modeling
+      - **Attitude and Orbit Control System Design** (2 repos)
+        - Definition: Simulation and analysis for designing control laws for satellite attitude and/or orbit, including classical and modern control approaches.
+        - Dimension: Simulation purpose and application focus within satellite modeling
+      - **Mission Scheduling Simulation** (1 repos)
+        - Definition: Simulation of satellite tasking and scheduling, including orbit propagation, coverage analysis, and task assignment.
+        - Dimension: Simulation purpose and application focus within satellite modeling
+      - **Reinforcement Learning for Control** (1 repos)
+        - Definition: Use of reinforcement learning techniques to develop control policies for satellite attitude or other subsystems.
+        - Dimension: Simulation purpose and application focus within satellite modeling
+    - **Data Analysis and Processing** (2 repos)
+      - Definition: Software focused on analyzing satellite data, such as telemetry, sensor readings, or mission products, to extract insights, detect anomalies, or support decision-making.
+      - Dimension: Function within satellite mission operations and control
+    - **Development Tools and Frameworks** (3 repos)
+      - Definition: Software that provides infrastructure, libraries, or environments to support the development, testing, or integration of satellite mission software.
+      - Dimension: Function within satellite mission operations and control
+  - **Environmental Monitoring and Earth Observation Applications** (74 repos)
+    - Definition: Applications using satellite data for environmental monitoring, including air quality, vegetation, water, and fire detection.
+    - Dimension: Environmental monitoring application domain
+    - **Vegetation and Agriculture** (20 repos)
+      - Definition: Repositories that monitor vegetation health, crop type, crop yield, agricultural land use, or plant-related parameters using satellite data.
+      - Dimension: By primary application focus within vegetation and agriculture
+      - **Crop Type Mapping and Classification** (5 repos)
+        - Definition: Repositories focused on identifying and mapping crop types or specific crop species from satellite imagery.
+        - Dimension: By specific crop type targeted for detection or mapping
+        - **General Crop Type Classification** (2 repos)
+          - Definition: Repositories that classify multiple crop types or perform generic crop type mapping without focusing on a single crop species.
+          - Dimension: By specific crop type targeted for detection or mapping
+        - **Oil Palm Detection** (1 repos)
+          - Definition: Repositories specifically designed to detect oil palm plantations or oil palm trees from satellite imagery.
+          - Dimension: By specific crop type targeted for detection or mapping
+        - **Cotton Field Detection** (1 repos)
+          - Definition: Repositories focused on detecting cotton fields or cotton crops in satellite imagery.
+          - Dimension: By specific crop type targeted for detection or mapping
+        - **Early Crop Detection (Crop-Agnostic)** (1 repos)
+          - Definition: Repositories that aim to detect crops early in the growing season without specifying a particular crop type, focusing on general crop emergence or presence.
+          - Dimension: By specific crop type targeted for detection or mapping
+      - **Vegetation Index Analysis and Monitoring** (6 repos)
+        - Definition: Repositories that compute, analyze, or visualize vegetation indices (e.g., NDVI, EVI) to monitor vegetation health, change, or trends over time.
+        - Dimension: Primary analytical approach for vegetation index studies
+        - **Vegetation index mapping and visualization** (1 repos)
+          - Definition: Repositories focused on generating static maps or visual representations of vegetation indices for a specific region and time period, often as a composite or average.
+          - Dimension: Primary analytical approach for vegetation index studies
+        - **Vegetation index time series analysis and resilience metrics** (2 repos)
+          - Definition: Repositories that analyze vegetation index time series to quantify ecosystem dynamics, resilience, stability, or trends over multiple time points.
+          - Dimension: Primary analytical approach for vegetation index studies
+        - **Vegetation index change detection between two dates** (1 repos)
+          - Definition: Repositories that compare vegetation index values between two specific dates to identify changes, often focusing on specific areas like forests or impacted zones.
+          - Dimension: Primary analytical approach for vegetation index studies
+        - **General-purpose vegetation index exploration systems** (1 repos)
+          - Definition: Repositories that provide a system or platform for computing and studying multiple vegetation indices, often with a broader research or educational purpose.
+          - Dimension: Primary analytical approach for vegetation index studies
+        - **Vegetation index phenology analysis** (1 repos)
+          - Definition: Repositories that use vegetation indices to study plant phenology, i.e., seasonal timing of vegetation events, often in relation to environmental factors.
+          - Dimension: Primary analytical approach for vegetation index studies
+      - **Agricultural Land Use and Database Management** (3 repos)
+        - Definition: Repositories that involve spatial databases, SQL queries, or workflows for managing and analyzing agricultural land use and vegetation cover data.
+        - Dimension: By primary application focus within vegetation and agriculture
+      - **Crop Yield Prediction and Estimation** (2 repos)
+        - Definition: Repositories that focus on predicting or estimating crop yield using satellite data, often combined with other data sources like weather or soil parameters.
+        - Dimension: By primary application focus within vegetation and agriculture
+      - **Invasive Species Detection and Forest Health Assessment** (3 repos)
+        - Definition: Repositories that detect invasive plant species or assess forest health, including tree detection and defoliation classification, using satellite imagery.
+        - Dimension: By primary application focus within vegetation and agriculture
+      - **Data Access and API Tools for Agricultural Applications** (1 repos)
+        - Definition: Repositories that provide tools, collections, or interfaces for accessing agricultural data or APIs, rather than performing direct analysis.
+        - Dimension: By primary application focus within vegetation and agriculture
+    - **Water Resources** (10 repos)
+      - Definition: Repositories that monitor water bodies, water quality, water levels, floods, inundation, or hydrological parameters using satellite data.
+      - Dimension: Hydrological application type
+      - **Flood and inundation monitoring** (3 repos)
+        - Definition: Repositories that detect, map, or analyze flood events and inundation extents using satellite imagery.
+        - Dimension: Hydrological application type
+      - **Water quality assessment** (2 repos)
+        - Definition: Repositories that derive water quality parameters (e.g., turbidity, chlorophyll, pH, dissolved oxygen) from satellite data.
+        - Dimension: Hydrological application type
+      - **Water level and extent estimation** (3 repos)
+        - Definition: Repositories that estimate water levels, surface water extent, or reservoir storage changes from satellite imagery.
+        - Dimension: Hydrological application type
+      - **Wave and coastal dynamics** (1 repos)
+        - Definition: Repositories that analyze wave conditions or coastal processes using satellite altimetry or other remote sensing data.
+        - Dimension: Hydrological application type
+      - **Hydrological model calibration** (1 repos)
+        - Definition: Repositories that use satellite-derived data to calibrate or improve hydrological models.
+        - Dimension: Hydrological application type
+    - **Air Quality and Atmospheric Composition** (10 repos)
+      - Definition: Repositories that monitor air pollutants (e.g., NO2, methane, CO, ozone, particulate matter), greenhouse gases, or atmospheric composition using satellite data.
+      - Dimension: Atmospheric constituent focus and analysis type
+      - **Nitrogen Dioxide (NO2) Monitoring and Analysis** (3 repos)
+        - Definition: Repositories focused on measuring, retrieving, predicting, or analyzing nitrogen dioxide (NO2) concentrations from satellite data.
+        - Dimension: Atmospheric constituent focus and analysis type
+      - **Methane (CH4) Detection and Quantification** (1 repos)
+        - Definition: Repositories centered on detecting, quantifying, or analyzing methane plumes or concentrations using satellite imagery.
+        - Dimension: Atmospheric constituent focus and analysis type
+      - **Carbon Dioxide (CO2) Retrieval** (1 repos)
+        - Definition: Repositories that focus on retrieving carbon dioxide (CO2) concentrations from satellite spectral measurements, often using advanced machine learning or inversion techniques.
+        - Dimension: Atmospheric constituent focus and analysis type
+      - **Multi-Pollutant Data Pipelines and Dashboards** (1 repos)
+        - Definition: Repositories that build data pipelines, dashboards, or integrated platforms for exploring multiple air pollutants simultaneously.
+        - Dimension: Atmospheric constituent focus and analysis type
+      - **Atmospheric Constituent Modeling and Climatology** (1 repos)
+        - Definition: Repositories that model atmospheric constituents other than NO2, CH4, or CO2, such as dimethyl sulfide (DMS), or produce climatological datasets.
+        - Dimension: Atmospheric constituent focus and analysis type
+      - **Greenhouse Gas Retrieval from Spectrometer Data** (1 repos)
+        - Definition: Repositories that retrieve greenhouse gas mixing ratios or concentrations from satellite spectrometer raw data using radiative transfer codes.
+        - Dimension: Atmospheric constituent focus and analysis type
+      - **Air Quality Impact Studies and Multivariate Analysis** (1 repos)
+        - Definition: Repositories that investigate relationships between air quality and other factors (e.g., green areas, urbanization) using multivariate statistical methods and satellite data.
+        - Dimension: Atmospheric constituent focus and analysis type
+      - **Emission Source Tracking and Atmospheric Transport** (1 repos)
+        - Definition: Repositories that track emission sources (e.g., ships) and model their atmospheric transport to link emissions with satellite observations.
+        - Dimension: Atmospheric constituent focus and analysis type
+    - **Fire Detection and Monitoring** (9 repos)
+      - Definition: Repositories that detect, monitor, or analyze wildfires, fire scars, or fire risk using satellite data.
+      - Dimension: Primary technical approach for fire detection and monitoring
+      - **Deep Learning Based Detection and Segmentation** (4 repos)
+        - Definition: Repositories that apply deep neural networks to automatically detect fires, smoke, or burned areas from satellite or aerial imagery.
+        - Dimension: Primary technical approach for fire detection and monitoring
+      - **Geospatial Data Visualization and Mapping** (2 repos)
+        - Definition: Repositories that focus on visualizing fire-related satellite data on maps or as animations to communicate spatial and temporal patterns.
+        - Dimension: Primary technical approach for fire detection and monitoring
+      - **Integrated Systems and Notification Platforms** (2 repos)
+        - Definition: Repositories that build end-to-end systems combining multiple data sources (satellite, weather, crowdsourcing) to predict, monitor, and alert users about wildfires.
+        - Dimension: Primary technical approach for fire detection and monitoring
+      - **Data Analysis and Algorithm Exploration** (1 repos)
+        - Definition: Repositories that primarily explore satellite data and algorithms for wildfire analysis, often in notebook form, without a complete application or trained model deployment.
+        - Dimension: Primary technical approach for fire detection and monitoring
+    - **Weather and Climate** (9 repos)
+      - Definition: Repositories that focus on weather forecasting, precipitation, climate patterns, or atmospheric dynamics using satellite data.
+      - Dimension: Weather and climate analysis method
+      - **Satellite simulator integration and evaluation** (2 repos)
+        - Definition: Tools that integrate or use satellite simulators (e.g., COSP) to emulate satellite observations from model output for evaluating climate or weather models.
+        - Dimension: Weather and climate analysis method
+      - **Machine learning-based forecasting** (4 repos)
+        - Definition: Projects that apply machine learning or deep learning techniques to predict weather variables (e.g., precipitation, temperature) using satellite and other data.
+        - Dimension: Weather and climate analysis method
+      - **Precipitation data blending and statistical analysis** (2 repos)
+        - Definition: Tools that combine satellite precipitation estimates with ground observations or perform statistical analysis of rainfall data.
+        - Dimension: Weather and climate analysis method
+      - **Application development for weather alerts** (1 repos)
+        - Definition: Software applications designed for end-user weather alerts or forecasting, often with a frontend component.
+        - Dimension: Weather and climate analysis method
+    - **Land Cover and Land Use** (6 repos)
+      - Definition: Repositories that classify, map, or monitor land cover types (e.g., urban, forest, water, agriculture) or land use changes using satellite data.
+      - Dimension: Specific land cover/land use application focus
+      - **Urban land cover and growth mapping** (1 repos)
+        - Definition: Repositories focused on mapping urban areas, built-up land, and urban expansion using satellite imagery.
+        - Dimension: Specific land cover/land use application focus
+      - **Land surface temperature estimation** (1 repos)
+        - Definition: Repositories that estimate land surface temperature from thermal satellite bands.
+        - Dimension: Specific land cover/land use application focus
+      - **Forest cover and deforestation monitoring** (4 repos)
+        - Definition: Repositories dedicated to detecting forest cover, forest loss, or deforestation using satellite imagery.
+        - Dimension: Specific land cover/land use application focus
+    - **Cryosphere and Polar Science** (1 repos)
+      - Definition: Repositories that monitor ice, snow, or polar regions using satellite data.
+      - Dimension: Environmental monitoring application domain
+    - **Wildlife and Ecology** (2 repos)
+      - Definition: Repositories that use satellite data for animal tracking, habitat monitoring, or ecological studies.
+      - Dimension: Environmental monitoring application domain
+    - **Disaster Response and Risk Assessment** (3 repos)
+      - Definition: Repositories that monitor or assess natural disasters (other than floods and fires, which have dedicated categories) or provide decision support for disaster management.
+      - Dimension: Environmental monitoring application domain
+    - **General Environmental Indicators and Tools** (4 repos)
+      - Definition: Repositories that provide tools, workflows, or multi-purpose environmental monitoring capabilities not specific to a single phenomenon.
+      - Dimension: Environmental monitoring application domain
+  - **Satellite Data Infrastructure and Management** (36 repos)
+    - Definition: Tools and systems for storing, distributing, and managing satellite data.
+    - Dimension: Primary function in satellite data lifecycle
+    - **Data Acquisition and Download** (7 repos)
+      - Definition: Tools and scripts for retrieving satellite data from various sources.
+      - Dimension: Data access and retrieval method
+      - **Direct API and archive access** (3 repos)
+        - Definition: Tools that retrieve satellite data directly from official or public data providers via their APIs, web services, or cloud archives, often with additional processing like spatial/temporal subsetting.
+        - Dimension: Data access and retrieval method
+      - **Web scraping and HTML parsing** (1 repos)
+        - Definition: Tools that extract satellite-related information from websites by automating browser interactions and parsing HTML content, rather than using official data APIs.
+        - Dimension: Data access and retrieval method
+      - **Geospatial processing and subsetting** (1 repos)
+        - Definition: Tools that focus on fetching and processing remote imagery by performing windowed reads, clipping to an area of interest, and stacking bands, often working with STAC metadata and requiring GDAL.
+        - Dimension: Data access and retrieval method
+      - **Decentralized and IPFS-based acquisition** (1 repos)
+        - Definition: Tools that integrate satellite data acquisition with decentralized storage systems like IPFS, ensuring permanent and content-addressed access to imagery.
+        - Dimension: Data access and retrieval method
+      - **Undefined or minimal functionality** (1 repos)
+        - Definition: Repositories with insufficient documentation to determine their data access method, or that appear to be placeholders or incomplete projects.
+        - Dimension: Data access and retrieval method
+    - **Data Management and Storage** (5 repos)
+      - Definition: Systems for storing, organizing, and managing satellite data and metadata.
+      - Dimension: System type in satellite data management
+      - **Frontend/Interface Systems** (2 repos)
+        - Definition: Systems that provide user interfaces for interacting with satellite data, often including authentication and role-based access.
+        - Dimension: System type in satellite data management
+      - **Data Acquisition/Ingestion Systems** (2 repos)
+        - Definition: Systems that collect or ingest satellite data from external sources, such as APIs or files, and often store it in databases.
+        - Dimension: System type in satellite data management
+      - **Monitoring/Status Tracking Systems** (1 repos)
+        - Definition: Systems that monitor satellite status or historical changes, often generating alerts or feeds based on data changes.
+        - Dimension: System type in satellite data management
+    - **Data Processing and Analysis** (12 repos)
+      - Definition: Tools for transforming, analyzing, or extracting information from satellite data.
+      - Dimension: Primary function in satellite data processing workflow
+      - **Data Access and Extraction** (1 repos)
+        - Definition: Tools focused on retrieving, reading, or extracting satellite data from various sources or formats.
+        - Dimension: Primary function in satellite data processing workflow
+      - **Data Transformation and Preprocessing** (3 repos)
+        - Definition: Tools that convert, clean, or preprocess satellite data into a more usable form, including format conversion, gridding, resampling, or applying corrections.
+        - Dimension: Primary function in satellite data processing workflow
+      - **Data Analysis and Computation** (2 repos)
+        - Definition: Tools that perform analytical computations on satellite data, such as statistical analysis, index calculation, or model-based processing.
+        - Dimension: Primary function in satellite data processing workflow
+      - **Data Packaging and Distribution** (1 repos)
+        - Definition: Tools that package, containerize, or provide deployment mechanisms for satellite data processing software.
+        - Dimension: Primary function in satellite data processing workflow
+      - **Pipeline Orchestration and Automation** (2 repos)
+        - Definition: Tools that manage, schedule, or automate multi-step satellite data processing workflows.
+        - Dimension: Primary function in satellite data processing workflow
+      - **Metadata and Filename Handling** (2 repos)
+        - Definition: Tools that parse, construct, or manage metadata or filenames associated with satellite data.
+        - Dimension: Primary function in satellite data processing workflow
+      - **General Geoprocessing Utilities** (1 repos)
+        - Definition: Libraries or suites providing a broad range of geoprocessing functions for Earth science applications, not specialized to a single task.
+        - Dimension: Primary function in satellite data processing workflow
+    - **Data Distribution and Serving** (4 repos)
+      - Definition: Platforms and services for making satellite data accessible to users.
+      - Dimension: Primary function in satellite data lifecycle
+    - **Data Cataloging and Discovery** (4 repos)
+      - Definition: Resources for indexing, listing, or curating satellite datasets and metadata.
+      - Dimension: Primary function in satellite data lifecycle
+    - **Data Visualization and Exploration** (3 repos)
+      - Definition: Tools for visualizing or interactively exploring satellite data.
+      - Dimension: Primary function in satellite data lifecycle
+    - **Datasets and Benchmarks** (1 repos)
+      - Definition: Repositories that primarily provide datasets or benchmarks for satellite-related research, including raw or processed data collections.
+      - Dimension: Primary function in satellite data lifecycle
+  - **Educational and Research Projects** (41 repos)
+    - Definition: Projects primarily for learning, teaching, or academic research in satellite-related fields.
+    - Dimension: By educational/research activity type
+    - **Thesis/dissertation research** (4 repos)
+      - Definition: Repositories containing code, data, or documentation produced as part of a bachelor's, master's, or doctoral thesis or dissertation.
+      - Dimension: By educational/research activity type
+    - **Course assignments and projects** (8 repos)
+      - Definition: Repositories created as part of a university course, including homework, final projects, or capstone projects.
+      - Dimension: By technical domain or application area
+      - **Satellite Control and Simulation** (2 repos)
+        - Definition: Projects focused on modeling, simulating, or controlling satellite attitude, orbit, or dynamics.
+        - Dimension: By technical domain or application area
+      - **Data Science and Machine Learning** (3 repos)
+        - Definition: Projects applying data science, machine learning, or statistical analysis to space-related or other datasets.
+        - Dimension: By technical domain or application area
+      - **Software Development and Data Structures** (1 repos)
+        - Definition: Projects focused on implementing software applications, algorithms, or data structures, often with a user interface.
+        - Dimension: By technical domain or application area
+      - **Web Development and Visualization** (2 repos)
+        - Definition: Projects that build web-based interfaces to display or interact with satellite or space-related data.
+        - Dimension: By technical domain or application area
+    - **Workshop and tutorial materials** (7 repos)
+      - Definition: Repositories containing educational materials such as slides, notebooks, or code for workshops, tutorials, or short courses.
+      - Dimension: Primary technical focus or domain of the tutorial content
+      - **Remote sensing and geospatial analysis** (5 repos)
+        - Definition: Tutorials focused on processing, analyzing, and visualizing satellite or aerial imagery for Earth observation, including techniques like image classification, time series analysis, and cloud-based processing.
+        - Dimension: Primary technical focus of the tutorial content
+        - **Cloud-based processing and data cubes** (1 repos)
+          - Definition: Tutorials that focus on processing satellite imagery using cloud platforms and on-demand data cubes, often leveraging STAC, COGs, and specialized packages like gdalcubes.
+          - Dimension: Primary technical focus of the tutorial content
+        - **Python ecosystem for satellite imagery** (1 repos)
+          - Definition: Tutorials that introduce the general Python ecosystem for satellite data analysis, covering tools like GDAL, rasterio, OpenCV, and NumPy for local processing and basic visualization.
+          - Dimension: Primary technical focus of the tutorial content
+        - **Hybrid local and cloud raster processing** (2 repos)
+          - Definition: Tutorials that combine local raster processing using libraries like rasterio with cloud-based processing using Google Earth Engine.
+          - Dimension: Primary technical focus of the tutorial content
+        - **Deep learning for land use/land cover classification** (1 repos)
+          - Definition: Tutorials that focus on applying deep learning algorithms to classify land use and land cover from satellite imagery.
+          - Dimension: Primary technical focus of the tutorial content
+      - **Environmental monitoring with satellite data** (1 repos)
+        - Definition: Tutorials that apply satellite data specifically to environmental monitoring, often in an academic course context, covering topics like real-time observation of Earth systems, climate, or ecology.
+        - Dimension: Primary technical focus or domain of the tutorial content
+      - **Medical imaging analysis** (1 repos)
+        - Definition: Tutorials that teach machine learning or image processing techniques for medical imaging, such as MRI or CT analysis, often in a workshop setting.
+        - Dimension: Primary technical focus or domain of the tutorial content
+    - **Learning experiments and personal exploration** (6 repos)
+      - Definition: Repositories where the primary purpose is self-learning or exploration of a technology or technique, often by an individual.
+      - Dimension: Specific technique or application focus within satellite image learning projects
+      - **Generative Models and Image Transformation** (1 repos)
+        - Definition: Repositories focused on studying or implementing generative models, such as GANs, for image transformation tasks.
+        - Dimension: Specific technique or application focus within satellite image learning projects
+      - **Image Classification with Deep Learning** (2 repos)
+        - Definition: Repositories that apply convolutional neural networks or transfer learning to classify satellite or related imagery, often as an initial exploration of deep learning frameworks.
+        - Dimension: Specific technique or application focus within satellite image learning projects
+      - **Semantic Segmentation** (1 repos)
+        - Definition: Repositories dedicated to studying or implementing semantic segmentation of satellite imagery using deep learning.
+        - Dimension: Specific technique or application focus within satellite image learning projects
+      - **GPS Simulation and Positioning** (1 repos)
+        - Definition: Repositories that simulate GPS systems or compute receiver positions from satellite coordinates, focusing on navigation algorithms.
+        - Dimension: Specific technique or application focus within satellite image learning projects
+      - **Hackathon and Exploratory Prototypes** (1 repos)
+        - Definition: Repositories created during hackathons or as quick exploratory prototypes, often with minimal documentation and a focus on demonstrating a concept with satellite imagery.
+        - Dimension: Specific technique or application focus within satellite image learning projects
+    - **Curated literature collections and bibliographies** (2 repos)
+      - Definition: Repositories that primarily aggregate references, papers, or links to other resources on a specific topic.
+      - Dimension: By educational/research activity type
+    - **Replication and reproducibility packages** (4 repos)
+      - Definition: Repositories that provide code and data to reproduce results from a published paper or study.
+      - Dimension: By educational/research activity type
+    - **Educational hardware/software kits and simulations** (3 repos)
+      - Definition: Repositories that provide complete educational kits, simulations, or interactive tools designed for hands-on learning.
+      - Dimension: By educational/research activity type
+    - **Data analysis and visualization projects** (5 repos)
+      - Definition: Repositories focused on analyzing and visualizing datasets, often for research or educational purposes, but not necessarily tied to a formal academic program.
+      - Dimension: By analytical approach
+      - **Statistical modeling** (2 repos)
+        - Definition: Projects that apply statistical models to satellite data for inference or risk assessment.
+        - Dimension: By analytical approach
+      - **Deep learning** (1 repos)
+        - Definition: Projects that employ deep learning models, often with domain adaptation, for satellite data processing tasks such as cloud retrieval.
+        - Dimension: By analytical approach
+      - **Descriptive visualization and analysis** (2 repos)
+        - Definition: Projects that primarily create visualizations and basic analyses to present satellite launch or mission data.
+        - Dimension: By analytical approach
+    - **Satellite communications exercises and calculations** (1 repos)
+      - Definition: Repositories containing exercises or scripts for satellite communications calculations, often for educational purposes.
+      - Dimension: By educational/research activity type
+    - **Research software and tools** (1 repos)
+      - Definition: Repositories that provide software packages, libraries, or tools intended for use by researchers or practitioners in a specific domain, not necessarily tied to a single publication or educational context.
+      - Dimension: By educational/research activity type
+  - **Space Weather and Astronomy** (12 repos)
+    - Definition: Software related to space weather, solar activity, and astronomical observations from satellites.
+    - Dimension: Primary function or task performed by the software
+    - **Data acquisition and access** (2 repos)
+      - Definition: Software for downloading, retrieving, or distributing space weather and astronomical data from specific sources or instruments.
+      - Dimension: Primary function or task performed by the software
+    - **Data analysis and processing** (5 repos)
+      - Definition: Software for analyzing, interpreting, or statistically processing space weather and astronomical data, often including visualization or model fitting.
+      - Dimension: Specific analytical approach or technique
+      - **Cross-mission event correlation** (1 repos)
+        - Definition: Repositories that search for and visualize coincidences between data from multiple missions or catalogs.
+        - Dimension: Specific analytical approach or technique
+      - **Machine learning classification** (1 repos)
+        - Definition: Repositories that apply machine learning algorithms to classify astronomical objects or events based on their features.
+        - Dimension: Specific analytical approach or technique
+      - **Data visualization and interpretation** (1 repos)
+        - Definition: Repositories focused on reading, plotting, and visually interpreting observational data without advanced statistical modeling.
+        - Dimension: Specific analytical approach or technique
+      - **Statistical analysis** (1 repos)
+        - Definition: Repositories that perform rigorous statistical analyses (e.g., clustering, correlation, resampling) to characterize and compare datasets.
+        - Dimension: Specific analytical approach or technique
+      - **Predictive modeling** (1 repos)
+        - Definition: Repositories that develop and evaluate predictive models (e.g., deep neural networks) to estimate physical quantities or forecast space weather phenomena.
+        - Dimension: Specific analytical approach or technique
+    - **Simulation and modeling** (2 repos)
+      - Definition: Software that computes physical quantities or ephemerides based on astronomical models, without necessarily involving real observational data.
+      - Dimension: Primary function or task performed by the software
+    - **Observation planning and scheduling** (1 repos)
+      - Definition: Software that helps plan or schedule astronomical observations, particularly for satellite tracking or telescope operations.
+      - Dimension: Primary function or task performed by the software
+    - **Instrumentation and calibration** (1 repos)
+      - Definition: Software for measuring, testing, or calibrating astronomical instruments using satellite signals or other known sources.
+      - Dimension: Primary function or task performed by the software
+    - **Image detection and object identification** (1 repos)
+      - Definition: Software that applies object detection or image classification to astronomical images, often to identify specific features like satellite trails or variable stars.
+      - Dimension: Primary function or task performed by the software
+  - **Satellite Hardware and Embedded Systems** (22 repos)
+    - Definition: Software for satellite hardware, embedded systems, and device drivers.
+    - Dimension: Specific subsystem or component within satellite hardware and embedded systems
+    - **On-Board Computer and Core Avionics Software** (5 repos)
+      - Definition: Software that runs on the main processing unit of the satellite, managing overall operations, data handling, and often providing a real-time operating system or bare-metal environment.
+      - Dimension: Operating environment / platform foundation
+      - **Operating system image builders and provisioning tools** (1 repos)
+        - Definition: Tools and utilities for creating, flashing, and managing full operating system images (e.g., Linux) for satellite on-board computers.
+        - Dimension: Operating environment / platform foundation
+      - **Real-time operating system (RTOS) based flight software** (1 repos)
+        - Definition: Flight software built on a real-time operating system kernel (e.g., FreeRTOS), providing deterministic scheduling and task management.
+        - Dimension: Operating environment / platform foundation
+      - **Bare-metal system software** (1 repos)
+        - Definition: Software that runs directly on hardware without an operating system, often including custom schedulers, drivers, and low-level routines.
+        - Dimension: Operating environment / platform foundation
+      - **Hardware abstraction and API frameworks** (1 repos)
+        - Definition: Libraries or SDKs that provide a programming interface to onboard hardware resources and peripherals, abstracting low-level details.
+        - Dimension: Operating environment / platform foundation
+      - **OBC hardware design files** (1 repos)
+        - Definition: Hardware design files (schematics, PCB layouts, etc.) for the on-board computer module itself, often accompanied by documentation.
+        - Dimension: Operating environment / platform foundation
+    - **Payload Software** (2 repos)
+      - Definition: Software that operates the satellite's mission-specific payload instruments or experiments, such as sensors, cameras, or scientific data collection.
+      - Dimension: Specific subsystem or component within satellite hardware and embedded systems
+    - **Communication Subsystem Software** (4 repos)
+      - Definition: Software that handles satellite communication, including radio transceivers, modulation/demodulation, and ground-station packet reception.
+      - Dimension: Specific subsystem or component within satellite hardware and embedded systems
+    - **Power Subsystem Software** (2 repos)
+      - Definition: Software that manages the satellite's electrical power system, including power generation, storage, and distribution.
+      - Dimension: Specific subsystem or component within satellite hardware and embedded systems
+    - **Tracking, Pointing, and Ground Support Hardware Software** (3 repos)
+      - Definition: Software for ground-based or onboard systems that track satellites, point antennas, or support satellite operations from the ground.
+      - Dimension: Specific subsystem or component within satellite hardware and embedded systems
+    - **Hardware Design and Datasets** (4 repos)
+      - Definition: Repositories that contain hardware design files (CAD, schematics, board layouts) or datasets collected from satellite hardware, rather than executable software.
+      - Dimension: Specific subsystem or component within satellite hardware and embedded systems
+    - **Educational CanSat and Small Satellite Projects** (1 repos)
+      - Definition: Software and firmware for educational satellite analogues like CanSats or small student-built satellites, often integrating multiple sensors and subsystems.
+      - Dimension: Specific subsystem or component within satellite hardware and embedded systems
+    - **Propulsion Subsystem Software** (1 repos)
+      - Definition: Software that controls or supports satellite propulsion systems, such as thrusters, propellant management, and related hardware.
+      - Dimension: Specific subsystem or component within satellite hardware and embedded systems
+  - **Miscellaneous** (59 repos)
+    - Definition: Repositories that do not fit into the above categories or have insufficient information for classification.
+    - Dimension: Functional purpose of the repository within satellite-related contexts
+    - **Configuration and Deployment** (8 repos)
+      - Definition: Repositories that provide automation, templates, or instructions for setting up, cloning, or configuring software systems, especially Red Hat Satellite and related infrastructure.
+      - Dimension: Primary functional role in configuration and deployment contexts
+      - **Deployment Automation** (3 repos)
+        - Definition: Repositories that automate the initial installation or creation of a system or environment from scratch or from a base state.
+        - Dimension: Primary functional role in configuration and deployment contexts
+      - **Configuration Management** (2 repos)
+        - Definition: Repositories that configure or customize an already-deployed system or service to meet specific requirements.
+        - Dimension: Primary functional role in configuration and deployment contexts
+      - **Environment Setup for Specific Use Cases** (2 repos)
+        - Definition: Repositories that provide instructions, patterns, or code for setting up a specialized environment or solution that combines multiple components for a particular scenario, often involving cloud or edge computing.
+        - Dimension: Primary functional role in configuration and deployment contexts
+      - **Personal Infrastructure Configuration** (1 repos)
+        - Definition: Repositories that configure personal or small-scale infrastructure, such as a personal website or domain routing.
+        - Dimension: Primary functional role in configuration and deployment contexts
+    - **Visualization and Mapping** (9 repos)
+      - Definition: Repositories focused on displaying satellite imagery, maps, or geospatial data, often through web or desktop interfaces.
+      - Dimension: Visualization interface type
+      - **Web-based interactive mapping** (3 repos)
+        - Definition: Repositories that provide interactive web-based mapping or visualization interfaces, typically using JavaScript libraries or frameworks.
+        - Dimension: Visualization interface type
+      - **Desktop or native application** (2 repos)
+        - Definition: Repositories that are desktop or native applications for visualization, typically written in languages like C++, Python, or using non-web runtimes.
+        - Dimension: Visualization interface type
+      - **Simple or static web display** (3 repos)
+        - Definition: Repositories that display satellite imagery or maps in a basic or static manner without rich interactivity, often as a simple web page or embedded image.
+        - Dimension: Visualization interface type
+      - **Automated retrieval and posting** (1 repos)
+        - Definition: Repositories that automatically fetch satellite imagery or maps and post or use them in some automated way, often as a bot or script.
+        - Dimension: Visualization interface type
+    - **Communication and Networking** (7 repos)
+      - Definition: Repositories dealing with data transmission, protocols, or network infrastructure, including satellite communication, mesh networks, and messaging systems.
+      - Dimension: Primary communication paradigm or networking function
+      - **Messaging and chat systems** (2 repos)
+        - Definition: Repositories focused on enabling direct text or file exchange between users or applications through client-server or peer-to-peer architectures.
+        - Dimension: Primary communication paradigm or networking function
+      - **Network libraries and protocol toolkits** (1 repos)
+        - Definition: Repositories providing reusable libraries or frameworks for network programming, packet capture, or protocol manipulation.
+        - Dimension: Primary communication paradigm or networking function
+      - **Mesh and ad-hoc networking** (1 repos)
+        - Definition: Repositories implementing decentralized, self-organizing networks, typically for scenarios where traditional infrastructure is unavailable.
+        - Dimension: Primary communication paradigm or networking function
+      - **Conditional access and security modules** (1 repos)
+        - Definition: Repositories dealing with access control, encryption, or conditional access for broadcast or communication systems.
+        - Dimension: Primary communication paradigm or networking function
+      - **Satellite-based timing and synchronization** (1 repos)
+        - Definition: Repositories that leverage satellite signals (e.g., GNSS) for precise timing, synchronization, or as a trust anchor for protocols.
+        - Dimension: Primary communication paradigm or networking function
+      - **Geolocation and scanning** (1 repos)
+        - Definition: Repositories focused on determining device location using wireless signals (WiFi, GNSS) or scanning for nearby networks.
+        - Dimension: Primary communication paradigm or networking function
+    - **Data Analysis and Processing** (3 repos)
+      - Definition: Repositories that perform analysis, processing, or extraction of information from satellite or sensor data, often using notebooks or data science tooling.
+      - Dimension: Functional purpose of the repository within satellite-related contexts
+    - **Simulation and Modeling** (3 repos)
+      - Definition: Repositories that simulate physical or engineering systems related to satellites, including orbital mechanics, electric fields, or spacecraft design.
+      - Dimension: Functional purpose of the repository within satellite-related contexts
+    - **Information and Reference** (4 repos)
+      - Definition: Repositories that serve as documentation, reference tables, or knowledge bases about satellites, bands, or space-related topics.
+      - Dimension: Functional purpose of the repository within satellite-related contexts
+    - **Application and Service** (9 repos)
+      - Definition: Repositories that implement end-user applications or services, including web apps, mobile apps, or desktop tools, often with specific user-facing functionality.
+      - Dimension: Application domain or primary user-facing function
+      - **Space and Satellite Information** (2 repos)
+        - Definition: Applications focused on providing or visualizing space-related data, such as satellite imagery, astronaut status, ISS location, or solar system information.
+        - Dimension: Application domain or primary user-facing function
+      - **Navigation and Location Services** (1 repos)
+        - Definition: Applications that assist users in determining their position or navigating within a physical space, using indoor or outdoor positioning technologies.
+        - Dimension: Application domain or primary user-facing function
+      - **Content Aggregation and Personal Publishing** (1 repos)
+        - Definition: Applications that collect and present content from multiple sources, often for personal use, such as blogs or news aggregators.
+        - Dimension: Application domain or primary user-facing function
+      - **Environmental and Resource Assessment** (2 repos)
+        - Definition: Applications that help users assess environmental conditions or resource potential, such as solar energy, rainwater harvesting, or wildfire detection.
+        - Dimension: Application domain or primary user-facing function
+      - **Safety and Monitoring** (2 repos)
+        - Definition: Applications that monitor conditions or events to enhance safety, such as drone telemetry for flight safety or community awareness of hazards.
+        - Dimension: Application domain or primary user-facing function
+      - **Instrument Control and Laboratory Automation** (1 repos)
+        - Definition: Applications that provide a user interface for controlling laboratory equipment or instruments, often via a web or desktop interface.
+        - Dimension: Application domain or primary user-facing function
+    - **Game and Entertainment** (3 repos)
+      - Definition: Repositories whose primary purpose is entertainment, including games, playful visualizations, or interactive experiences with a space or satellite theme.
+      - Dimension: Functional purpose of the repository within satellite-related contexts
+    - **Plugin and Extension** (3 repos)
+      - Definition: Repositories that extend or modify existing software platforms, such as browser extensions, GNOME Shell extensions, or game server plugins.
+      - Dimension: Functional purpose of the repository within satellite-related contexts
+    - **Unclassified or Insufficient Information** (10 repos)
+      - Definition: Repositories with no README, insufficient description, or unclear purpose, preventing reliable categorization.
+      - Dimension: Repository documentation and metadata completeness
+      - **No documentation** (4 repos)
+        - Definition: Repository has no README, no description, and no meaningful metadata; only the repository name is available.
+        - Dimension: Repository documentation and metadata completeness
+      - **Minimal metadata only** (4 repos)
+        - Definition: Repository has a short description or primary language but lacks a README or any detailed documentation.
+        - Dimension: Repository documentation and metadata completeness
+      - **Generic template documentation** (1 repos)
+        - Definition: Repository contains only default or boilerplate documentation from a framework or tool, not specific to the project's actual purpose.
+        - Dimension: Repository documentation and metadata completeness
+      - **Adequate documentation** (1 repos)
+        - Definition: Repository has a README or other documentation that sufficiently describes the project's purpose, functionality, and usage.
+        - Dimension: Repository documentation and metadata completeness
+  - **Non-Satellite/Non-Space Software** (11 repos)
+    - Definition: Repositories that are unrelated to satellite or space software, despite potentially misleading names or keywords.
+    - Dimension: Primary software purpose or domain
+    - **Development Tools and Libraries** (3 repos)
+      - Definition: Repositories that provide reusable components, frameworks, bindings, or utilities intended to be integrated into or support the development of other software applications.
+      - Dimension: Primary software purpose or domain
+    - **Observability and Monitoring** (1 repos)
+      - Definition: Repositories focused on collecting, processing, or managing telemetry data such as metrics, traces, and logs for system or application monitoring.
+      - Dimension: Primary software purpose or domain
+    - **Infrastructure Automation and Management** (1 repos)
+      - Definition: Repositories that provide automation, configuration, or lifecycle management for servers, networks, or other infrastructure components.
+      - Dimension: Primary software purpose or domain
+    - **End-User Applications** (5 repos)
+      - Definition: Repositories that implement standalone applications or tools intended for direct use by end users to accomplish specific tasks, without requiring integration into another software system.
+      - Dimension: Application domain or primary user task
+      - **Utility and Diagnostic Tools** (2 repos)
+        - Definition: Applications that provide a specific utility function, often for measuring, testing, or simplifying a common task.
+        - Dimension: Application domain or primary user task
+      - **Business and Operations Management** (2 repos)
+        - Definition: Applications designed to manage business or operational resources, such as inventory or auctions.
+        - Dimension: Application domain or primary user task
+      - **Game Client Modifications** (1 repos)
+        - Definition: Modifications or enhancements to game clients that add features or alter behavior.
+        - Dimension: Application domain or primary user task
+    - **Non-Software Artifacts** (1 repos)
+      - Definition: Repositories that do not contain functional software but rather textual or creative works, such as poetry, documentation, or other non-executable content.
+      - Dimension: Primary software purpose or domain

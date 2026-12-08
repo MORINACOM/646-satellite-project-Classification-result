@@ -1,0 +1,3 @@
+eatlas/CS_NESP-MaC-2-3_AIMS_Benth-Reflect
+manavkaushik/Poverty-Estimation-using-Satellite-Imagery-through-Deep-Learning-and-Transfer-Learning
+rfernand387/SL2P-CCRS

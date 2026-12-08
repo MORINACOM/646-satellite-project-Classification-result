@@ -1,0 +1,4 @@
+jacobbieker/goes-gpm-weather-forecasting
+philippmwirth/Predicting-Rain-from-Satellite-Images
+roshantariq/Nowcasting-Convective-Rainfall-in-West-Africa-using-ConvLSTM
+vishalvrv9/multi-modal-weather-forecasting

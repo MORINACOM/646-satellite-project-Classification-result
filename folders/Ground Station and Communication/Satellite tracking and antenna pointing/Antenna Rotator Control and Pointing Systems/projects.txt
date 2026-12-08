@@ -1,0 +1,4 @@
+AmrHammdalla/pointing_satellites
+W8LID/LID-Track
+grinje/AutoSatTracker
+kfnx/Chinasat11-auto-tracking

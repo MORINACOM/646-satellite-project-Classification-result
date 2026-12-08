@@ -1,0 +1,4 @@
+ICTD-IITD/IndiaSAT
+Pratham082/Computer-Vision
+association-rosia/flair-2
+kprimetis/Large_Scale_Land_Cover_Mapping_with_Satellite_Imagery_and_CNN

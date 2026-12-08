@@ -1,0 +1,4 @@
+SatelliteShorelines/SDS_Benchmark
+corentin-dfg/Satellite-Image-Time-Series-Datasets
+huazai2023/awesome-satellite-imagery-datasets
+jiupinjia/gtav-sattellite-imagery-dataset

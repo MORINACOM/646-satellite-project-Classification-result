@@ -1,0 +1,4 @@
+NeeteshDadwariya/satellite-image-ship-detection
+UKMIITB/CNN_AircraftDetection
+sarachaourar/YOLOv8-Based-Car-Detection-on-Satellite-Images
+shrutimary15/Ship-detection-in-satellite-images

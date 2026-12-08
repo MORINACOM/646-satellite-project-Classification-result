@@ -1,0 +1,4 @@
+Matt-Hornsby/satelliteEx
+cbassa/apertif_satellites
+gtrainar/findStarlink
+kd2bd/predict

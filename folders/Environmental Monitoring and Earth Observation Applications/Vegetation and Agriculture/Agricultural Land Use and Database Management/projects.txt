@@ -1,0 +1,3 @@
+DimRS/RemoteSensing_automated_workflow_agriculture
+SAliHossaini/Spatial-database-and-SQL-query-statements-of-vegetation-land-cover
+TriesteM/CropGIS

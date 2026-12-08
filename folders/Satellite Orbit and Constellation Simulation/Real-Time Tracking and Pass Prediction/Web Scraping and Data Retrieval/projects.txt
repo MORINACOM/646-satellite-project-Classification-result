@@ -1,0 +1,3 @@
+IntelligentFunction/satellite_finder
+Zhen-Shin/n2yo-tracker
+pradakev/SatelliteScout

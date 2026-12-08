@@ -1,0 +1,4 @@
+Iconem/search-satellite-imagery
+Seyed-Ali-Ahmadi/Awesome_Satellite_Benchmark_Datasets
+chrieke/awesome-satellite-imagery-datasets
+satellite-image-deep-learning/datasets

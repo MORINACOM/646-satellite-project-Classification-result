@@ -1,0 +1,2 @@
+JoramMillenaar/CaliFire-GeoScope
+benbarsdell/burned-area-viz

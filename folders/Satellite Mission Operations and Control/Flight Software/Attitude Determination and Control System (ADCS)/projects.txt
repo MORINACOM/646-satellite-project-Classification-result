@@ -1,0 +1,2 @@
+PyCubed-Mini/MagnetorquerGNC
+oygx210/openSatCon

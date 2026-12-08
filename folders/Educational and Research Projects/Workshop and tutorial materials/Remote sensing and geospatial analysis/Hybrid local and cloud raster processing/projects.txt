@@ -1,0 +1,2 @@
+bwsi-hadr-2024/05-Rasters-and-satellite-imagery
+bwsi-hadr/05-Rasters-and-satellite-imagery

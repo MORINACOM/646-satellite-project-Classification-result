@@ -1,0 +1,2 @@
+bethanwhite/wrf-cosp
+genna-clow/cesm_cosp_chlor

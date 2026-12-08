@@ -1,0 +1,4 @@
+cran/satres
+julianManning/SatDataRetriever
+mkap007/GEE-Satellite_Imagery_Extraction
+vdevauxchupin/Satellite_Downloader

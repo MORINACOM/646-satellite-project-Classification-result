@@ -1,0 +1,4 @@
+boroju/aidl-upc-winter2024-satellite-imagery
+chinglamchoi/sunflower_team
+czaloumi/fire-risk-analysis
+fire2a/FireScars

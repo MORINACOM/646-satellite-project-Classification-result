@@ -1,0 +1,2 @@
+ayushdabra/dubai-satellite-imagery-segmentation
+jayrajsinh255/Satellite_Image_segmentation

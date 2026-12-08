@@ -1,0 +1,3 @@
+EdwardSimpson/Object_Detection_In_Satellites
+paulinhacnn/Satellite_Image_Object_Detection
+wri/mmdetection-satellite-dinov2

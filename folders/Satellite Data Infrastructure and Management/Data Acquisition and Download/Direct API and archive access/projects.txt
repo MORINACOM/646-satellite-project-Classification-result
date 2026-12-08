@@ -1,0 +1,3 @@
+HeQinWill/SentinelStream
+SEE-GEO/pansat
+wvenialbo/GOES-DL

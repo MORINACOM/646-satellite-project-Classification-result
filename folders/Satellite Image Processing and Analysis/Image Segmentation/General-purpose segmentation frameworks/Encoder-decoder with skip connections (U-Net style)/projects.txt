@@ -1,0 +1,2 @@
+ptalon91/cnn-for-satellite-data
+rkcosmos/Satellite-Kaggle

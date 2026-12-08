@@ -1,0 +1,2 @@
+BradAJ/satclass
+dstolbert/CNNs-for-classifying-satellite-images-of-crops

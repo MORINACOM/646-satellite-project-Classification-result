@@ -1,0 +1,2 @@
+kunanba/damage-from-satellite-images
+mapbox/satellite-change-detect

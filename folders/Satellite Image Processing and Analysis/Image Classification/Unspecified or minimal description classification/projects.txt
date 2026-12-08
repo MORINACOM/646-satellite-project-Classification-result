@@ -1,0 +1,4 @@
+Paulledermann/Satellite_Image_Classification
+SujayGS/Land-Cover-Classification-Using-Satellite-Images
+sandhintivr/planet-amazon
+sefalab/Spatial_Project

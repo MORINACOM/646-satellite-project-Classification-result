@@ -1,0 +1,2 @@
+EthanGlenn/GOES-Satellite-RGB
+mapbox/nodata

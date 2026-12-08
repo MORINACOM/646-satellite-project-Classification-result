@@ -1,0 +1,35 @@
+{
+  "ranks": [
+    {
+      "name": "Domain",
+      "definition": "Broad functional area within satellite and space-related software, representing the highest-level categorization.",
+      "typical_depth": 0
+    },
+    {
+      "name": "Subdomain",
+      "definition": "Major functional purpose or application area within a domain, distinguishing primary software categories.",
+      "typical_depth": 1
+    },
+    {
+      "name": "Functional Category",
+      "definition": "Specific functional role, task type, or application focus within a subdomain.",
+      "typical_depth": 2
+    },
+    {
+      "name": "Technical Approach",
+      "definition": "Methodology, algorithm, model architecture, or technical strategy used to accomplish the functional category.",
+      "typical_depth": 3
+    },
+    {
+      "name": "Implementation Detail",
+      "definition": "Specific variant, target object, data source, or fine-grained technical choice within an approach.",
+      "typical_depth": 4
+    },
+    {
+      "name": "Fine-grained Specificity",
+      "definition": "Extremely specific detail, such as a particular model variant, target feature, or visualization technique.",
+      "typical_depth": 5
+    }
+  ],
+  "rationale": "The dimension paths consistently start with a broad domain (D0), then narrow to a subdomain (D1), then to a functional category (D2). Deeper levels (D3+) refine further into technical approaches, implementation details, and fine-grained specifics. This six-level structure captures the observed granularity progression from coarse to fine, with typical depths matching the average path length and accommodating the maximum depth of 6."
+}

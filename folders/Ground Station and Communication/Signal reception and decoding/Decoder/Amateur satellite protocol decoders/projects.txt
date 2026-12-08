@@ -1,0 +1,2 @@
+AMSAT-EA/HADES-D-decoder
+baskiton/SatsDecoder

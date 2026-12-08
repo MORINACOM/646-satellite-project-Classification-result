@@ -1,0 +1,2 @@
+UMSATS/power-tsat6
+spacelab-ufsc/edc-power-adapter

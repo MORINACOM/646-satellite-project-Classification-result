@@ -1,0 +1,4 @@
+darkiron71/GOES-SATELLITE-IMAGES-RASPBERRYPI
+dernasherbrezon/r2cloud
+hazcoper/distributed_ground_station
+va7eex/Pi_WXRX

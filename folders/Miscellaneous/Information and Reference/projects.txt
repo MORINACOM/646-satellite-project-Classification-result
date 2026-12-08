@@ -1,0 +1,4 @@
+AtikulRahi/Satellite-bands
+Constellation-Labs/whitepaper-technical
+IETF-Satellite-Networks/side-meeting-IETF121
+SOILSAT/Sat_Info
